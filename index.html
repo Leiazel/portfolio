@@ -8,16 +8,16 @@
 
   <!-- SEO Meta Tags -->
   <meta name="description"
-    content="Portfolio profesional de Damián Ezequiel Fernández. Estudiante de Licenciatura en Informática (UNLP), especializado en desarrollo backend (Python, Java), gestión de proyectos (Project Management &amp; Scrum), Cloud AWS e IA Generativa.">
+    content="Portfolio profesional de Damián Ezequiel Fernández. Estudiante de Licenciatura en Informática (UNLP), especializado en desarrollo backend (Python, Java), gestión de proyectos (Project Management, Scrum, Kanban &amp; Jira), Cloud AWS e IA Generativa.">
   <meta name="keywords"
-    content="Damián Ezequiel Fernández, Leiazel, Portfolio, Backend, Python, Java, Project Management, Scrum, AWS Cloud, Gemini IA, UNLP, Informática, Argentina">
+    content="Damián Ezequiel Fernández, Leiazel, Portfolio, Backend, Python, Java, Project Management, Scrum, Kanban, Jira, AWS Cloud, Gemini IA, UNLP, Informática, Argentina">
   <meta name="author" content="Damián Ezequiel Fernández">
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Damián Ezequiel Fernández | Backend &amp; Project Management">
   <meta property="og:description"
-    content="Portfolio profesional de Damián Ezequiel Fernández. Backend, Project Management, Cloud AWS e IA Generativa.">
+    content="Portfolio profesional de Damián Ezequiel Fernández. Backend, Project Management (Scrum, Kanban, Jira), Cloud AWS e IA Generativa.">
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -34,33 +34,34 @@
 </head>
 
 <body>
+  <a href="#inicio" class="skip-link">Saltar al contenido principal</a>
 
   <!-- Background Grid & Glowing Blobs -->
-  <div class="bg-grid"></div>
-  <div class="glow-blob blob-1"></div>
-  <div class="glow-blob blob-2"></div>
-  <div class="glow-blob blob-3"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="glow-blob blob-1" aria-hidden="true"></div>
+  <div class="glow-blob blob-2" aria-hidden="true"></div>
+  <div class="glow-blob blob-3" aria-hidden="true"></div>
 
   <!-- Navbar -->
-  <nav class="navbar" id="navbar">
+  <nav class="navbar" id="navbar" aria-label="Navegación principal">
     <div class="nav-container">
       <a href="#inicio" class="logo" id="logo">
         <span class="logo-accent">fz_damian99</span><span class="logo-slash">~/</span>
       </a>
-      <ul class="nav-links">
+      <ul class="nav-links" id="nav-links">
         <li><a href="#inicio" class="nav-link active" id="link-inicio"><i
-              class="fa-solid fa-terminal mr-2"></i>inicio</a></li>
+              class="fa-solid fa-terminal mr-2" aria-hidden="true"></i>inicio</a></li>
         <li><a href="#proyectos" class="nav-link" id="link-proyectos"><i
-              class="fa-solid fa-code-branch mr-2"></i>proyectos</a></li>
+              class="fa-solid fa-code-branch mr-2" aria-hidden="true"></i>proyectos</a></li>
         <li><a href="#habilidades" class="nav-link" id="link-habilidades"><i
-              class="fa-solid fa-cubes mr-2"></i>habilidades</a></li>
+              class="fa-solid fa-cubes mr-2" aria-hidden="true"></i>habilidades</a></li>
         <li><a href="#certificados" class="nav-link" id="link-certificados"><i
-              class="fa-solid fa-certificate mr-2"></i>certificados</a></li>
+              class="fa-solid fa-certificate mr-2" aria-hidden="true"></i>certificados</a></li>
         <li><a href="#contacto" class="nav-link" id="link-contacto"><i
-              class="fa-solid fa-envelope mr-2"></i>contacto</a></li>
+              class="fa-solid fa-envelope mr-2" aria-hidden="true"></i>contacto</a></li>
       </ul>
-      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú de navegación">
-        <i class="fa-solid fa-bars"></i>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-links">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
       </button>
     </div>
   </nav>
@@ -70,7 +71,7 @@
     <div class="hero-container">
       <div class="hero-info">
         <div class="status-badge" id="status-badge">
-          <span class="status-dot"></span> Backend Developer &amp; Project Management
+          <span class="status-dot" aria-hidden="true"></span> Backend Developer &amp; Project Management
         </div>
         <h1 class="hero-title" id="hero-title">
           Hola, soy <span class="text-gradient">Damián Fernández</span>
@@ -80,28 +81,42 @@
         </h2>
         <p class="hero-description">
           Estudiante de Informática (UNLP) con perfil proactivo y metódico, enfocado en desarrollo backend, arquitectura
-          modular y gestión de proyectos (Project Management &amp; Scrum). Experiencia en Python, Java, consumo y diseño
-          de APIs REST, cloud con AWS y análisis de datos, integrando herramientas de IA Generativa para la optimización
-          de procesos técnicos y de gestión.
+          modular y gestión ágil de proyectos (Project Management, Scrum &amp; Kanban). Experiencia en coordinación de flujos de trabajo con Jira, trabajo en equipo multidisciplinario, diseño de APIs REST, servicios Cloud con AWS y análisis de datos, integrando Inteligencia Artificial para la optimización de procesos técnicos, estimaciones y entregas de alto valor.
         </p>
+
+        <!-- Key Highlights Strip -->
+        <div class="hero-metrics" aria-label="Indicadores clave de perfil">
+          <div class="metric-pill">
+            <span class="metric-val font-mono">PM + IA</span>
+            <span class="metric-lbl">Certificado YPF (36h)</span>
+          </div>
+          <div class="metric-pill">
+            <span class="metric-val font-mono">Scrum &amp; Kanban</span>
+            <span class="metric-lbl">Gestión en Jira</span>
+          </div>
+          <div class="metric-pill">
+            <span class="metric-val font-mono">5+</span>
+            <span class="metric-lbl">Credenciales Oficiales</span>
+          </div>
+        </div>
 
         <div class="hero-cta">
           <a href="#contacto" class="btn btn-primary" id="btn-hero-contact">
-            <i class="fa-solid fa-paper-plane"></i> Contactarme
+            <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Contactarme
           </a>
           <a href="CV%20-%20Fernandez,%20Damian%20Ezequiel%202026.pdf"
             download="CV - Fernandez, Damian Ezequiel 2026.pdf" class="btn btn-secondary" id="btn-hero-cv">
-            <i class="fa-solid fa-download"></i> Descargar CV
+            <i class="fa-solid fa-download" aria-hidden="true"></i> Descargar CV
           </a>
         </div>
 
         <div class="social-links">
-          <a href="https://github.com/Leiazel" target="_blank" aria-label="GitHub de Damián" id="social-github"><i
-              class="fa-brands fa-github"></i></a>
-          <a href="https://www.linkedin.com/in/fz-damian99" target="_blank" aria-label="LinkedIn de Damián"
-            id="social-linkedin"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="https://github.com/Leiazel" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Damián" id="social-github"><i
+              class="fa-brands fa-github" aria-hidden="true"></i></a>
+          <a href="https://www.linkedin.com/in/fz-damian99" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Damián"
+            id="social-linkedin"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
           <a href="mailto:Fz.damian99@gmail.com" aria-label="Correo de Damián" id="social-email"><i
-              class="fa-solid fa-envelope"></i></a>
+              class="fa-solid fa-envelope" aria-hidden="true"></i></a>
         </div>
       </div>
 
@@ -109,7 +124,7 @@
       <div class="terminal-wrapper">
         <div class="terminal" id="terminal">
           <div class="terminal-header">
-            <div class="terminal-buttons">
+            <div class="terminal-buttons" aria-hidden="true">
               <span class="t-btn t-btn-close"></span>
               <span class="t-btn t-btn-minimize"></span>
               <span class="t-btn t-btn-maximize"></span>
@@ -117,14 +132,13 @@
             <div class="terminal-title">bash - damian@pc: ~</div>
             <div class="terminal-status">CONNECTED</div>
           </div>
-          <div class="terminal-body" id="terminal-body">
+          <div class="terminal-body" id="terminal-body" role="log" aria-live="polite" aria-label="Salida de la terminal interactiva">
             <!-- Simulated Boot Sequence -->
-            <div class="terminal-line"><span class="t-output font-mute">[SYSTEM] Initializing portfolio v2.6.5...</span>
+            <div class="terminal-line"><span class="t-output font-mute">[SYSTEM] Initializing portfolio v2.7.0...</span>
             </div>
             <div class="terminal-line"><span class="t-output font-mute">[SYSTEM] Loading environment variables...
                 SUCCESS</span></div>
-            <div class="terminal-line"><span class="t-output font-mute">[SYSTEM] Welcome, developer guest. Type 'help'
-                for commands.</span></div>
+            <div class="terminal-line"><span class="t-output font-mute">[SYSTEM] Welcome, developer guest. Type 'help' or click a command below.</span></div>
             <div class="terminal-line"><span class="t-prompt">damian@pc:~$</span> <span class="t-command">whoami</span>
             </div>
             <div class="terminal-line"><span class="t-output font-primary">Damián Ezequiel Fernández | Backend Dev &amp;
@@ -134,20 +148,31 @@
             <div class="terminal-line">
               <span class="t-output font-secondary">
                 {<br>
-                &nbsp;&nbsp;"focus": ["Backend", "Project Management", "Cloud AWS", "IA Generativa"],<br>
+                &nbsp;&nbsp;"focus": ["Backend", "Project Management &amp; Agile", "Cloud AWS", "IA Generativa"],<br>
+                &nbsp;&nbsp;"methodologies": ["Scrum", "Kanban", "Jira", "Trabajo en Equipo"],<br>
                 &nbsp;&nbsp;"languages": ["Python", "Java", "GDScript", "SQL", "JavaScript"],<br>
-                &nbsp;&nbsp;"certifications": ["AWS Cloud (Commit Academy)", "Domina la IA con Gemini", "IA en la
-                Práctica (Daxus)", "Liderazgo (Santander)"],<br>
+                &nbsp;&nbsp;"certifications": ["Project Management + IA (Fundación YPF)", "AWS Cloud (Commit Academy)", "Domina la IA con Gemini", "IA en la Práctica (Daxus)", "Liderazgo (Santander)"],<br>
                 &nbsp;&nbsp;"location": "Ensenada, Buenos Aires, Argentina"<br>
                 }
               </span>
             </div>
             <div class="terminal-line active-line">
               <span class="t-prompt">damian@pc:~$</span>
-              <input type="text" class="terminal-input" id="terminal-input" autofocus autocomplete="off"
-                spellcheck="false" aria-label="Entrada de la terminal">
-              <span class="terminal-cursor"></span>
+              <input type="text" class="terminal-input" id="terminal-input" autocomplete="off"
+                spellcheck="false" placeholder="Escribe un comando (ej. help)..." aria-label="Entrada de comando de la terminal">
+              <span class="terminal-cursor" aria-hidden="true"></span>
             </div>
+          </div>
+          <!-- Quick Command Bar for 1-Click UX -->
+          <div class="terminal-quick-bar" aria-label="Comandos rápidos de terminal">
+            <span class="quick-bar-label font-mono">Quick Run:</span>
+            <button type="button" class="cmd-chip" data-cmd="about">about</button>
+            <button type="button" class="cmd-chip" data-cmd="skills">skills</button>
+            <button type="button" class="cmd-chip" data-cmd="certificados">certificados</button>
+            <button type="button" class="cmd-chip" data-cmd="projects">projects</button>
+            <button type="button" class="cmd-chip" data-cmd="education">education</button>
+            <button type="button" class="cmd-chip" data-cmd="cv">cv</button>
+            <button type="button" class="cmd-chip cmd-chip-clear" data-cmd="clear">clear</button>
           </div>
         </div>
       </div>
@@ -604,12 +629,24 @@
                   <span class="skill-label">Project Management</span>
                 </div>
                 <div class="skill-icon-card">
-                  <div class="skill-icon"><i class="fa-solid fa-users text-yellow"></i></div>
-                  <span class="skill-label">Scrum &amp; Ágil</span>
+                  <div class="skill-icon"><i class="fa-brands fa-jira text-cyan"></i></div>
+                  <span class="skill-label">Jira</span>
+                </div>
+                <div class="skill-icon-card">
+                  <div class="skill-icon"><i class="fa-solid fa-arrows-spin text-yellow"></i></div>
+                  <span class="skill-label">Scrum</span>
+                </div>
+                <div class="skill-icon-card">
+                  <div class="skill-icon"><i class="fa-solid fa-table-columns text-green"></i></div>
+                  <span class="skill-label">Kanban</span>
+                </div>
+                <div class="skill-icon-card">
+                  <div class="skill-icon"><i class="fa-solid fa-people-group text-magenta"></i></div>
+                  <span class="skill-label">Trabajo en Equipo</span>
                 </div>
                 <div class="skill-icon-card">
                   <div class="skill-icon"><i class="fa-solid fa-wand-magic-sparkles text-cyan"></i></div>
-                  <span class="skill-label">IA Generativa (Gemini)</span>
+                  <span class="skill-label">IA + Productividad</span>
                 </div>
                 <div class="skill-icon-card">
                   <div class="skill-icon"><i class="fa-brands fa-git-alt text-magenta"></i></div>
@@ -637,10 +674,11 @@
             <div class="skills-category-group mt-4">
               <div class="category-title">[COMPETENCIAS &amp; HABILIDADES BLANDAS]</div>
               <div class="soft-skills-tags">
-                <span class="soft-tag"><i class="fa-solid fa-list-check mr-2 text-magenta"></i>Planificación y
-                  Organización</span>
+                <span class="soft-tag"><i class="fa-solid fa-people-group mr-2 text-magenta"></i>Trabajo en Equipo &amp; Sinergia</span>
+                <span class="soft-tag"><i class="fa-solid fa-users-gear mr-2 text-yellow"></i>Liderazgo Colaborativo</span>
+                <span class="soft-tag"><i class="fa-solid fa-list-check mr-2 text-magenta"></i>Planificación &amp; Sprints</span>
+                <span class="soft-tag"><i class="fa-solid fa-bars-progress mr-2 text-green"></i>Gestión de Flujos (Kanban)</span>
                 <span class="soft-tag"><i class="fa-solid fa-comments mr-2 text-cyan"></i>Comunicación Asertiva</span>
-                <span class="soft-tag"><i class="fa-solid fa-people-group mr-2 text-yellow"></i>Trabajo en Equipo</span>
                 <span class="soft-tag"><i class="fa-solid fa-shuffle mr-2 text-green"></i>Adaptabilidad</span>
                 <span class="soft-tag"><i class="fa-solid fa-brain mr-2 text-magenta"></i>Resolución Analítica</span>
               </div>
@@ -654,8 +692,55 @@
               </div>
             </div>
 
-            <div class="console-line mt-3"><span class="c-accent"># Diagnóstico: Perfil backend, gestión ágil y
-                tecnologías cloud/IA verificado.</span></div>
+            <div class="console-line mt-3"><span class="c-accent"># Diagnóstico: Perfil backend, Project Management certificado (YPF), gestión ágil (Scrum/Kanban/Jira) y cloud/IA verificado.</span></div>
+          </div>
+        </div>
+
+        <!-- Project Management & Agile Methodology Bento Showcase -->
+        <div class="pm-methodology-showcase">
+          <div class="pm-showcase-header">
+            <div class="pm-showcase-title-group">
+              <span class="pm-badge font-mono"><i class="fa-solid fa-compass-drafting" aria-hidden="true"></i> FRAMEWORK DE GESTIÓN</span>
+              <h3 class="pm-showcase-title">Enfoque en Project Management, Agilidad &amp; Trabajo en Equipo</h3>
+            </div>
+            <span class="pm-showcase-sub font-mono">Scrum · Kanban · Jira · IA</span>
+          </div>
+          <div class="pm-pillars-grid">
+            <div class="pm-pillar-card">
+              <div class="pm-pillar-top">
+                <span class="pm-pillar-icon"><i class="fa-brands fa-jira" aria-hidden="true"></i></span>
+                <span class="pm-pillar-num font-mono">01</span>
+              </div>
+              <h4 class="pm-pillar-title">Gestión en Jira &amp; Backlog</h4>
+              <p class="pm-pillar-desc">Estructuración de <strong>Epics</strong>, <strong>User Stories</strong> y criterios de aceptación claros. Priorización de backlog orientada a valor, estimación de esfuerzo y seguimiento transparente de métricas e hitos.</p>
+            </div>
+
+            <div class="pm-pillar-card">
+              <div class="pm-pillar-top">
+                <span class="pm-pillar-icon"><i class="fa-solid fa-arrows-spin" aria-hidden="true"></i></span>
+                <span class="pm-pillar-num font-mono">02</span>
+              </div>
+              <h4 class="pm-pillar-title">Scrum &amp; Flujo Kanban</h4>
+              <p class="pm-pillar-desc">Facilitación de ceremonias ágiles (<em>Sprint Planning, Daily, Review y Retrospectiva</em>) combinada con tableros visuales <strong>Kanban</strong> y límites de <em>Work In Progress (WIP)</em> para entregas continuas sin cuellos de botella.</p>
+            </div>
+
+            <div class="pm-pillar-card">
+              <div class="pm-pillar-top">
+                <span class="pm-pillar-icon"><i class="fa-solid fa-people-group" aria-hidden="true"></i></span>
+                <span class="pm-pillar-num font-mono">03</span>
+              </div>
+              <h4 class="pm-pillar-title">Trabajo en Equipo &amp; Sinergia</h4>
+              <p class="pm-pillar-desc">Articulación entre perfiles técnicos y de negocio, comunicación empática y asertiva, resolución temprana de bloqueos y construcción de entornos colaborativos de alto rendimiento.</p>
+            </div>
+
+            <div class="pm-pillar-card">
+              <div class="pm-pillar-top">
+                <span class="pm-pillar-icon"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i></span>
+                <span class="pm-pillar-num font-mono">04</span>
+              </div>
+              <h4 class="pm-pillar-title">Project Management + IA</h4>
+              <p class="pm-pillar-desc">Aplicación práctica de <strong>IA Generativa</strong> para acelerar el refinamiento de requerimientos, identificación preventiva de riesgos, documentación técnica y optimización de tiempos operativos.</p>
+            </div>
           </div>
         </div>
       </div>
@@ -671,36 +756,105 @@
       </div>
 
       <p class="section-intro">
-        Certificaciones técnicas oficiales, credenciales verificables y formación especializada en Cloud Computing
-        (AWS), Inteligencia Artificial y Gestión de Proyectos.
+        Certificaciones oficiales, credenciales verificables y formación especializada en Gestión Ágil de Proyectos (Project Management + IA, Scrum, Kanban &amp; Jira), Cloud Computing (AWS) e Inteligencia Artificial.
       </p>
 
-      <!-- Certificates Cards Grid -->
-      <div class="certificates-grid">
+      <!-- Certificate Category Filters -->
+      <div class="cert-filters" role="tablist" aria-label="Filtrar certificaciones por área">
+        <button type="button" class="cert-filter-btn active" data-filter="all" role="tab" aria-selected="true">
+          <i class="fa-solid fa-layer-group" aria-hidden="true"></i> Todas <span class="filter-count">5</span>
+        </button>
+        <button type="button" class="cert-filter-btn" data-filter="pm" role="tab" aria-selected="false">
+          <i class="fa-solid fa-diagram-project" aria-hidden="true"></i> Project Management &amp; Liderazgo <span class="filter-count">2</span>
+        </button>
+        <button type="button" class="cert-filter-btn" data-filter="ai" role="tab" aria-selected="false">
+          <i class="fa-solid fa-brain" aria-hidden="true"></i> Inteligencia Artificial <span class="filter-count">3</span>
+        </button>
+        <button type="button" class="cert-filter-btn" data-filter="cloud" role="tab" aria-selected="false">
+          <i class="fa-brands fa-aws" aria-hidden="true"></i> Cloud &amp; AWS <span class="filter-count">1</span>
+        </button>
+      </div>
 
-        <!-- Cert 1: AWS Commit Academy -->
-        <article class="cert-card" id="cert-aws">
+      <!-- Certificates Cards Grid -->
+      <div class="certificates-grid" id="certificates-grid">
+
+        <!-- Cert 1: Project Management + IA - Fundación YPF -->
+        <article class="cert-card" id="cert-ypf-pm" data-category="pm ai">
           <div class="cert-badge-strip">
-            <span class="cert-tag tag-cloud"><i class="fa-brands fa-aws"></i> AWS Cloud &amp; Serverless</span>
-            <span class="cert-verified"><i class="fa-solid fa-circle-check"></i> Verificado</span>
+            <span class="cert-tag tag-ypf"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i> Project Management + IA</span>
+            <span class="cert-verified"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> 36 Horas</span>
           </div>
-          <div class="cert-preview-box">
-            <img src="assets/certificates/certificado_aws_commit_academy_damian_fernandez.png"
-              alt="Certificado Fundamentos de AWS: Cloud, Serverless y Operación - Damián Ezequiel Fernández"
-              class="cert-img cert-preview-trigger"
-              data-full="assets/certificates/certificado_aws_commit_academy_damian_fernandez.png"
-              data-title="Fundamentos de AWS: Cloud, Serverless y Operación — Damián Ezequiel Fernández (Commit Academy)">
+          <div class="cert-preview-box" role="button" tabindex="0" aria-label="Ampliar certificado Project Management + IA de Fundación YPF">
+            <img src="assets/certificates/certificado_project_management_ypf_damian_fernandez.png"
+              alt="Certificado Project Management + IA - Fundación YPF - Damián Ezequiel Fernández"
+              class="cert-img cert-preview-trigger" loading="lazy"
+              data-full="assets/certificates/certificado_project_management_ypf_damian_fernandez.png"
+              data-title="Project Management + IA (36 hs sincrónicas) — Damián Ezequiel Fernández (Fundación YPF)">
             <div class="cert-overlay">
-              <span class="cert-zoom-btn"><i class="fa-solid fa-magnifying-glass-plus"></i> Ampliar Certificado</span>
+              <span class="cert-zoom-btn"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i> Ampliar Certificado</span>
             </div>
           </div>
           <div class="cert-content">
             <div class="cert-issuer-row">
-              <span class="cert-issuer"><i class="fa-solid fa-cloud text-yellow"></i> Commit Academy</span>
+              <span class="cert-issuer"><i class="fa-solid fa-building text-cyan" aria-hidden="true"></i> Fundación YPF</span>
+              <span class="cert-date font-mono">09 Oct 2026</span>
+            </div>
+            <h3 class="cert-title">Project Management + IA</h3>
+            <p class="cert-holder"><i class="fa-solid fa-user-check text-magenta" aria-hidden="true"></i> Titular: <strong>Damián Ezequiel
+                Fernández</strong></p>
+            <p class="cert-desc">
+              Capacitación integral de 36 horas sincrónicas en gestión de proyectos, metodologías ágiles (Scrum, Kanban),
+              administración y seguimiento en Jira, coordinación y trabajo en equipo multidisciplinario, e integración
+              estratégica de Inteligencia Artificial para la optimización de flujos y entregables.
+            </p>
+            <div class="cert-metadata">
+              <div class="cert-meta-item">
+                <span class="meta-label">Modalidad &amp; Horas:</span>
+                <span class="meta-val font-mono">36 hs sincrónicas</span>
+              </div>
+              <div class="cert-meta-item">
+                <span class="meta-label">Emisor &amp; Firma:</span>
+                <span class="meta-val">Gustavo Schiappacasse (Dir. Ejecutivo)</span>
+              </div>
+            </div>
+            <div class="cert-actions">
+              <button type="button" class="btn-cert btn-cert-verify cert-view-action"
+                data-src="assets/certificates/certificado_project_management_ypf_damian_fernandez.png"
+                data-alt="Certificado Project Management + IA - Fundación YPF - Damián Ezequiel Fernández" id="btn-view-ypf">
+                <i class="fa-solid fa-eye" aria-hidden="true"></i> Ver Certificado
+              </button>
+              <a href="assets/certificates/certificado_project_management_ypf_damian_fernandez.pdf"
+                download="Certificado_Project_Management_IA_YPF_Damian_Fernandez.pdf" class="btn-cert btn-cert-download"
+                id="btn-dl-ypf">
+                <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> PDF
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Cert 2: AWS Commit Academy -->
+        <article class="cert-card" id="cert-aws" data-category="cloud">
+          <div class="cert-badge-strip">
+            <span class="cert-tag tag-cloud"><i class="fa-brands fa-aws" aria-hidden="true"></i> AWS Cloud &amp; Serverless</span>
+            <span class="cert-verified"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Verificado</span>
+          </div>
+          <div class="cert-preview-box" role="button" tabindex="0" aria-label="Ampliar certificado Fundamentos de AWS de Commit Academy">
+            <img src="assets/certificates/certificado_aws_commit_academy_damian_fernandez.png"
+              alt="Certificado Fundamentos de AWS: Cloud, Serverless y Operación - Damián Ezequiel Fernández"
+              class="cert-img cert-preview-trigger" loading="lazy"
+              data-full="assets/certificates/certificado_aws_commit_academy_damian_fernandez.png"
+              data-title="Fundamentos de AWS: Cloud, Serverless y Operación — Damián Ezequiel Fernández (Commit Academy)">
+            <div class="cert-overlay">
+              <span class="cert-zoom-btn"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i> Ampliar Certificado</span>
+            </div>
+          </div>
+          <div class="cert-content">
+            <div class="cert-issuer-row">
+              <span class="cert-issuer"><i class="fa-solid fa-cloud text-yellow" aria-hidden="true"></i> Commit Academy</span>
               <span class="cert-date font-mono">18 Sep 2026</span>
             </div>
             <h3 class="cert-title">Fundamentos de AWS: Cloud, Serverless y Operación</h3>
-            <p class="cert-holder"><i class="fa-solid fa-user-check text-magenta"></i> Titular: <strong>Damián Ezequiel
+            <p class="cert-holder"><i class="fa-solid fa-user-check text-magenta" aria-hidden="true"></i> Titular: <strong>Damián Ezequiel
                 Fernández</strong></p>
             <p class="cert-desc">
               Validación oficial de competencias en infraestructura Cloud en AWS, arquitectura serverless y buenas
@@ -719,40 +873,40 @@
             <div class="cert-actions">
               <a href="https://www.commitacademy.io/app/verify-certificate/cert_y9aBrU6p8h" target="_blank"
                 rel="noopener noreferrer" class="btn-cert btn-cert-verify" id="btn-verify-aws">
-                <i class="fa-solid fa-arrow-up-right-from-square"></i> Verificar Online
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Verificar Online
               </a>
               <a href="assets/certificates/certificado_aws_commit_academy_damian_fernandez.pdf"
                 download="Certificado_AWS_Damian_Ezequiel_Fernandez.pdf" class="btn-cert btn-cert-download"
                 id="btn-dl-aws">
-                <i class="fa-solid fa-file-pdf"></i> PDF
+                <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> PDF
               </a>
             </div>
           </div>
         </article>
 
-        <!-- Cert 2: Daxus Latam IA en la Práctica -->
-        <article class="cert-card" id="cert-daxus-ia">
+        <!-- Cert 3: Daxus Latam IA en la Práctica -->
+        <article class="cert-card" id="cert-daxus-ia" data-category="ai">
           <div class="cert-badge-strip">
-            <span class="cert-tag tag-ai"><i class="fa-solid fa-brain"></i> IA en la Práctica</span>
-            <span class="cert-verified"><i class="fa-solid fa-circle-check"></i> 8 Horas</span>
+            <span class="cert-tag tag-ai"><i class="fa-solid fa-brain" aria-hidden="true"></i> IA en la Práctica</span>
+            <span class="cert-verified"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> 8 Horas</span>
           </div>
-          <div class="cert-preview-box">
+          <div class="cert-preview-box" role="button" tabindex="0" aria-label="Ampliar certificado Inmersión Inteligencia Artificial en la Práctica">
             <img src="assets/certificates/certificado_daxus_ia_practica_damian_fernandez.png"
               alt="Certificado Inmersión Inteligencia Artificial en la Práctica - Damián Ezequiel Fernández"
-              class="cert-img cert-preview-trigger"
+              class="cert-img cert-preview-trigger" loading="lazy"
               data-full="assets/certificates/certificado_daxus_ia_practica_damian_fernandez.png"
               data-title="Inmersión Inteligencia Artificial en la Práctica — Damián Ezequiel Fernández (Daxus Latam)">
             <div class="cert-overlay">
-              <span class="cert-zoom-btn"><i class="fa-solid fa-magnifying-glass-plus"></i> Ampliar Certificado</span>
+              <span class="cert-zoom-btn"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i> Ampliar Certificado</span>
             </div>
           </div>
           <div class="cert-content">
             <div class="cert-issuer-row">
-              <span class="cert-issuer"><i class="fa-solid fa-atom text-magenta"></i> Daxus Latam</span>
+              <span class="cert-issuer"><i class="fa-solid fa-atom text-magenta" aria-hidden="true"></i> Daxus Latam</span>
               <span class="cert-date font-mono">3 Oct 2026</span>
             </div>
             <h3 class="cert-title">Inmersión Inteligencia Artificial en la Práctica</h3>
-            <p class="cert-holder"><i class="fa-solid fa-user-check text-magenta"></i> Titular: <strong>Damián Ezequiel
+            <p class="cert-holder"><i class="fa-solid fa-user-check text-magenta" aria-hidden="true"></i> Titular: <strong>Damián Ezequiel
                 Fernández</strong></p>
             <p class="cert-desc">
               Certificado de participación en el evento intensivo de aplicación práctica de Inteligencia Artificial para
@@ -772,41 +926,41 @@
               <button type="button" class="btn-cert btn-cert-verify cert-view-action"
                 data-src="assets/certificates/certificado_daxus_ia_practica_damian_fernandez.png"
                 data-alt="Certificado Inmersión IA - Damián Ezequiel Fernández" id="btn-view-daxus">
-                <i class="fa-solid fa-eye"></i> Ver Certificado
+                <i class="fa-solid fa-eye" aria-hidden="true"></i> Ver Certificado
               </button>
               <a href="assets/certificates/certificado_daxus_ia_practica_damian_fernandez.pdf"
                 download="Certificado_IA_Practica_Daxus_Damian_Fernandez.pdf" class="btn-cert btn-cert-download"
                 id="btn-dl-daxus">
-                <i class="fa-solid fa-file-pdf"></i> PDF
+                <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> PDF
               </a>
             </div>
           </div>
         </article>
 
-        <!-- Cert 3: Santander & Google Domina la IA con Gemini -->
-        <article class="cert-card" id="cert-gemini">
+        <!-- Cert 4: Santander & Google Domina la IA con Gemini -->
+        <article class="cert-card" id="cert-gemini" data-category="ai">
           <div class="cert-badge-strip">
-            <span class="cert-tag tag-google"><i class="fa-brands fa-google"></i> Santander &amp; Google Gemini</span>
-            <span class="cert-verified"><i class="fa-solid fa-circle-check"></i> Finalizado</span>
+            <span class="cert-tag tag-google"><i class="fa-brands fa-google" aria-hidden="true"></i> Santander &amp; Google Gemini</span>
+            <span class="cert-verified"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Finalizado</span>
           </div>
-          <div class="cert-preview-box">
+          <div class="cert-preview-box" role="button" tabindex="0" aria-label="Ampliar certificado Domina la IA con Gemini">
             <img src="assets/certificates/certificado_gemini_santander_damian_fernandez.png"
               alt="Certificado Domina la IA con Gemini - Damian Ezequiel Fernandez"
-              class="cert-img cert-preview-trigger"
+              class="cert-img cert-preview-trigger" loading="lazy"
               data-full="assets/certificates/certificado_gemini_santander_damian_fernandez.png"
               data-title="Domina la IA con Gemini — Damian Ezequiel Fernandez (Santander Open Academy &amp; Google)">
             <div class="cert-overlay">
-              <span class="cert-zoom-btn"><i class="fa-solid fa-magnifying-glass-plus"></i> Ampliar Certificado</span>
+              <span class="cert-zoom-btn"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i> Ampliar Certificado</span>
             </div>
           </div>
           <div class="cert-content">
             <div class="cert-issuer-row">
-              <span class="cert-issuer"><i class="fa-brands fa-google text-cyan"></i> Santander Open Academy &amp;
+              <span class="cert-issuer"><i class="fa-brands fa-google text-cyan" aria-hidden="true"></i> Santander Open Academy &amp;
                 Google</span>
               <span class="cert-date font-mono">13 Sep 2026</span>
             </div>
             <h3 class="cert-title">Domina la IA con Gemini</h3>
-            <p class="cert-holder"><i class="fa-solid fa-user-check text-magenta"></i> Titular: <strong>Damian Ezequiel
+            <p class="cert-holder"><i class="fa-solid fa-user-check text-magenta" aria-hidden="true"></i> Titular: <strong>Damian Ezequiel
                 Fernandez</strong></p>
             <p class="cert-desc">
               Curso oficial completado sobre fundamentos y técnicas avanzadas con modelos Gemini de Google: ingeniería
@@ -826,39 +980,39 @@
               <button type="button" class="btn-cert btn-cert-verify cert-view-action"
                 data-src="assets/certificates/certificado_gemini_santander_damian_fernandez.png"
                 data-alt="Certificado Gemini Google - Damian Ezequiel Fernandez" id="btn-view-gemini">
-                <i class="fa-solid fa-eye"></i> Ver Certificado
+                <i class="fa-solid fa-eye" aria-hidden="true"></i> Ver Certificado
               </button>
               <a href="assets/certificates/certificado_gemini_santander_damian_fernandez.pdf"
                 download="Certificado_Gemini_Google_Damian_Fernandez.pdf" class="btn-cert btn-cert-download"
                 id="btn-dl-gemini">
-                <i class="fa-solid fa-file-pdf"></i> PDF
+                <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> PDF
               </a>
             </div>
           </div>
         </article>
 
-        <!-- Cert 4: Santander Liderazgo -->
-        <article class="cert-card" id="cert-liderazgo">
+        <!-- Cert 5: Santander Liderazgo -->
+        <article class="cert-card" id="cert-liderazgo" data-category="pm">
           <div class="cert-badge-strip">
-            <span class="cert-tag tag-leader"><i class="fa-solid fa-users-gear"></i> Liderazgo &amp; Gestión</span>
-            <span class="cert-verified"><i class="fa-solid fa-circle-check"></i> 8 Horas</span>
+            <span class="cert-tag tag-leader"><i class="fa-solid fa-users-gear" aria-hidden="true"></i> Liderazgo &amp; Gestión</span>
+            <span class="cert-verified"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> 8 Horas</span>
           </div>
-          <div class="cert-preview-box">
+          <div class="cert-preview-box" role="button" tabindex="0" aria-label="Ampliar certificado Liderazgo de Santander Open Academy">
             <img src="assets/certificates/certificado_liderazgo_santander_damian_fernandez.png"
-              alt="Certificado Liderazgo - Damian Ezequiel Fernandez" class="cert-img cert-preview-trigger"
+              alt="Certificado Liderazgo - Damian Ezequiel Fernandez" class="cert-img cert-preview-trigger" loading="lazy"
               data-full="assets/certificates/certificado_liderazgo_santander_damian_fernandez.png"
               data-title="Liderazgo — Damian Ezequiel Fernandez (Santander Open Academy)">
             <div class="cert-overlay">
-              <span class="cert-zoom-btn"><i class="fa-solid fa-magnifying-glass-plus"></i> Ampliar Certificado</span>
+              <span class="cert-zoom-btn"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i> Ampliar Certificado</span>
             </div>
           </div>
           <div class="cert-content">
             <div class="cert-issuer-row">
-              <span class="cert-issuer"><i class="fa-solid fa-award text-yellow"></i> Santander Open Academy</span>
+              <span class="cert-issuer"><i class="fa-solid fa-award text-yellow" aria-hidden="true"></i> Santander Open Academy</span>
               <span class="cert-date font-mono">8 Oct 2026</span>
             </div>
             <h3 class="cert-title">Liderazgo</h3>
-            <p class="cert-holder"><i class="fa-solid fa-user-check text-magenta"></i> Titular: <strong>Damian Ezequiel
+            <p class="cert-holder"><i class="fa-solid fa-user-check text-magenta" aria-hidden="true"></i> Titular: <strong>Damian Ezequiel
                 Fernandez</strong></p>
             <p class="cert-desc">
               Acreditación oficial en competencias de liderazgo directivo y colaborativo, gestión y cohesión de equipos
@@ -878,12 +1032,12 @@
               <button type="button" class="btn-cert btn-cert-verify cert-view-action"
                 data-src="assets/certificates/certificado_liderazgo_santander_damian_fernandez.png"
                 data-alt="Certificado Liderazgo Santander - Damian Ezequiel Fernandez" id="btn-view-liderazgo">
-                <i class="fa-solid fa-eye"></i> Ver Certificado
+                <i class="fa-solid fa-eye" aria-hidden="true"></i> Ver Certificado
               </button>
               <a href="assets/certificates/certificado_liderazgo_santander_damian_fernandez.pdf"
                 download="Certificado_Liderazgo_Santander_Damian_Fernandez.pdf" class="btn-cert btn-cert-download"
                 id="btn-dl-liderazgo">
-                <i class="fa-solid fa-file-pdf"></i> PDF
+                <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> PDF
               </a>
             </div>
           </div>
@@ -895,31 +1049,29 @@
       <div class="education-compact-panel">
         <div class="panel-header">
           <div class="panel-header-title">
-            <i class="fa-solid fa-graduation-cap text-magenta"></i> Formación Profesional &amp; Trayectoria Continua
+            <i class="fa-solid fa-graduation-cap text-magenta" aria-hidden="true"></i> Formación Profesional &amp; Trayectoria Continua
           </div>
           <span class="panel-header-badge font-mono">&lt;formacion_continua /&gt;</span>
         </div>
         <div class="education-grid">
 
-          <!-- Item 1: Project Management -->
+          <!-- Item 1: Project Management + IA -->
           <div class="edu-item highlight-card">
-            <div class="edu-icon"><i class="fa-solid fa-diagram-project text-magenta"></i></div>
+            <div class="edu-icon"><i class="fa-solid fa-diagram-project text-magenta" aria-hidden="true"></i></div>
             <div class="edu-details">
               <div class="edu-top">
-                <h4 class="edu-title">Project Management</h4>
-                <span class="edu-dates font-mono">Agosto 2026 – Septiembre 2026</span>
+                <h4 class="edu-title">Project Management + IA</h4>
+                <span class="edu-dates font-mono">18 Ago 2026 – 09 Oct 2026</span>
               </div>
-              <span class="edu-org">Fundación YPF</span>
-              <p class="edu-desc">Gestión y planificación ágil de proyectos (Scrum), estimación y organización de
-                sprints, definición de requerimientos técnicos y liderazgo colaborativo de equipos.</p>
-              <span class="edu-status-tag completed"><i class="fa-solid fa-circle-check"></i> Formación
-                completada</span>
+              <span class="edu-org">Fundación YPF · 36 horas reloj sincrónicas</span>
+              <p class="edu-desc">Formación integral en gestión ágil de proyectos (Scrum, Kanban, Jira). Planificación y estimación de sprints, gestión visual de flujos de trabajo, trabajo en equipo y liderazgo colaborativo, articulado con herramientas de Inteligencia Artificial para potenciar la productividad y la toma de decisiones.</p>
+              <span class="edu-status-tag completed"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Formación completada &amp; Certificada</span>
             </div>
           </div>
 
           <!-- Item 2: Análisis de Datos con Python -->
           <div class="edu-item">
-            <div class="edu-icon"><i class="fa-solid fa-chart-line text-cyan"></i></div>
+            <div class="edu-icon"><i class="fa-solid fa-chart-line text-cyan" aria-hidden="true"></i></div>
             <div class="edu-details">
               <div class="edu-top">
                 <h4 class="edu-title">Análisis de Datos con Python</h4>
@@ -928,14 +1080,14 @@
               <span class="edu-org">Fundación CILSA</span>
               <p class="edu-desc">Ingeniería y procesamiento de datos, pipelines de análisis con librerías Python y
                 Pandas, visualización analítica para resolución orientada a datos.</p>
-              <span class="edu-status-tag completed"><i class="fa-solid fa-circle-check"></i> Formación
+              <span class="edu-status-tag completed"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Formación
                 completada</span>
             </div>
           </div>
 
           <!-- Item 3: Desarrollo Web Full Stack -->
           <div class="edu-item">
-            <div class="edu-icon"><i class="fa-solid fa-layer-group text-yellow"></i></div>
+            <div class="edu-icon"><i class="fa-solid fa-layer-group text-yellow" aria-hidden="true"></i></div>
             <div class="edu-details">
               <div class="edu-top">
                 <h4 class="edu-title">Desarrollo Web Full Stack</h4>
@@ -944,13 +1096,13 @@
               <span class="edu-org">Fundación CILSA</span>
               <p class="edu-desc">Desarrollo de aplicaciones integrales frontend y backend, integración de APIs RESTful,
                 diseño responsivo y buenas prácticas de arquitectura web.</p>
-              <span class="edu-status-tag in-progress"><i class="fa-solid fa-spinner fa-spin"></i> En curso</span>
+              <span class="edu-status-tag in-progress"><i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i> En curso</span>
             </div>
           </div>
 
           <!-- Item 4: Licenciatura en Informática -->
           <div class="edu-item">
-            <div class="edu-icon"><i class="fa-solid fa-building-columns text-green"></i></div>
+            <div class="edu-icon"><i class="fa-solid fa-building-columns text-green" aria-hidden="true"></i></div>
             <div class="edu-details">
               <div class="edu-top">
                 <h4 class="edu-title">Licenciatura en Informática</h4>
@@ -959,7 +1111,7 @@
               <span class="edu-org">Universidad Nacional de La Plata (UNLP)</span>
               <p class="edu-desc">Formación académica de grado en Ciencias de la Computación: algoritmos complejos,
                 estructuras de datos, OOP, paradigmas de software y bases de datos relacionales.</p>
-              <span class="edu-status-tag in-progress"><i class="fa-solid fa-spinner fa-spin"></i> Carrera de grado en
+              <span class="edu-status-tag in-progress"><i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i> Carrera de grado en
                 curso</span>
             </div>
           </div>
@@ -967,7 +1119,7 @@
         </div>
 
         <div class="cert-incoming-notice">
-          <i class="fa-solid fa-satellite-dish text-magenta"></i>
+          <i class="fa-solid fa-satellite-dish text-magenta" aria-hidden="true"></i>
           <span>Sección preparada para desplegar nuevas certificaciones y acreditaciones oficiales a medida que se
             completen las evaluaciones técnicas.</span>
         </div>
@@ -988,13 +1140,12 @@
         <div class="contact-info-panel">
           <h3 class="contact-panel-title">¿Hablamos sobre un proyecto?</h3>
           <p class="contact-panel-desc">
-            Mi bandeja de entrada está abierta para ofertas de trabajo, consultas académicas o de proyectos, o
-            simplemente para charlar de desarrollo.
+            Mi bandeja de entrada está abierta para ofertas de trabajo, propuestas de desarrollo o gestión de proyectos (Project Management / Scrum), consultas académicas o simplemente para conectar.
           </p>
 
           <div class="contact-details">
             <div class="contact-item" id="contact-mail">
-              <div class="contact-icon-box"><i class="fa-solid fa-envelope"></i></div>
+              <div class="contact-icon-box" aria-hidden="true"><i class="fa-solid fa-envelope"></i></div>
               <div class="contact-item-text">
                 <span class="contact-label">Email</span>
                 <a href="mailto:Fz.damian99@gmail.com" class="contact-link">Fz.damian99@gmail.com</a>
@@ -1002,7 +1153,7 @@
             </div>
 
             <div class="contact-item" id="contact-phone">
-              <div class="contact-icon-box"><i class="fa-solid fa-phone"></i></div>
+              <div class="contact-icon-box" aria-hidden="true"><i class="fa-solid fa-phone"></i></div>
               <div class="contact-item-text">
                 <span class="contact-label">Teléfono</span>
                 <a href="tel:+542214358177" class="contact-link">+54 221 4358177</a>
@@ -1010,7 +1161,7 @@
             </div>
 
             <div class="contact-item" id="contact-location">
-              <div class="contact-icon-box"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="contact-icon-box" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></div>
               <div class="contact-item-text">
                 <span class="contact-label">Ubicación</span>
                 <span class="contact-link">Ensenada, Buenos Aires, Argentina</span>
@@ -1022,7 +1173,7 @@
         <!-- Terminal Contact Form -->
         <div class="contact-form-container">
           <div class="terminal-header form-terminal-header">
-            <div class="terminal-buttons">
+            <div class="terminal-buttons" aria-hidden="true">
               <span class="t-btn t-btn-close"></span>
               <span class="t-btn t-btn-minimize"></span>
               <span class="t-btn t-btn-maximize"></span>
@@ -1031,23 +1182,23 @@
           </div>
           <form class="contact-form" id="contact-form">
             <div class="form-line">
-              <span class="form-prompt font-mono">&gt; Nombre:</span>
-              <input type="text" id="form-name" required placeholder="Tu nombre..." autocomplete="off">
+              <label for="form-name" class="form-prompt font-mono">&gt; Nombre:</label>
+              <input type="text" id="form-name" name="name" required placeholder="Tu nombre..." autocomplete="name">
             </div>
             <div class="form-line">
-              <span class="form-prompt font-mono">&gt; Correo electrónico:</span>
-              <input type="email" id="form-email" required placeholder="Tu correo electrónico..." autocomplete="off">
+              <label for="form-email" class="form-prompt font-mono">&gt; Correo electrónico:</label>
+              <input type="email" id="form-email" name="email" required placeholder="Tu correo electrónico..." autocomplete="email">
             </div>
             <div class="form-line text-area-line">
-              <span class="form-prompt font-mono">&gt; Mensaje:</span>
-              <textarea id="form-message" required placeholder="Tu mensaje o propuesta..." rows="4"></textarea>
+              <label for="form-message" class="form-prompt font-mono">&gt; Mensaje:</label>
+              <textarea id="form-message" name="message" required placeholder="Tu mensaje o propuesta..." rows="4"></textarea>
             </div>
             <div class="form-submit-line">
               <button type="submit" class="btn btn-terminal font-mono" id="form-submit">
-                <i class="fa-solid fa-circle-play"></i> Enviar Mensaje
+                <i class="fa-solid fa-circle-play" aria-hidden="true"></i> Enviar Mensaje
               </button>
             </div>
-            <div class="form-status-output font-mono" id="form-status-output"></div>
+            <div class="form-status-output font-mono" id="form-status-output" role="status" aria-live="polite"></div>
           </form>
         </div>
       </div>
@@ -1065,26 +1216,32 @@
       </div>
       <div class="footer-right">
         <div class="footer-links">
-          <a href="https://github.com/Leiazel" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
-          <a href="https://www.linkedin.com/in/fz-damian99" target="_blank"><i class="fa-brands fa-linkedin"></i>
+          <a href="https://github.com/Leiazel" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+          <a href="https://www.linkedin.com/in/fz-damian99" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin" aria-hidden="true"></i>
             LinkedIn</a>
         </div>
       </div>
     </div>
   </footer>
 
+  <!-- Floating Scroll to Top Button -->
+  <button type="button" class="scroll-top-btn" id="scroll-top-btn" aria-label="Volver arriba">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
   <!-- Lightbox Modal -->
   <div class="lightbox-overlay" id="lightbox-overlay" role="dialog" aria-modal="true"
     aria-label="Visor de imagen ampliada">
-    <button class="lightbox-close" id="lightbox-close" aria-label="Cerrar visor"><i
-        class="fa-solid fa-xmark"></i></button>
-    <button class="lightbox-arrow lightbox-prev" id="lightbox-prev" aria-label="Imagen anterior"><i
-        class="fa-solid fa-chevron-left"></i></button>
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Cerrar visor"><i
+        class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+    <button type="button" class="lightbox-arrow lightbox-prev" id="lightbox-prev" aria-label="Imagen anterior"><i
+        class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
     <div class="lightbox-content">
       <img class="lightbox-img" id="lightbox-img" src="" alt="Imagen ampliada">
+      <div class="lightbox-caption" id="lightbox-caption"></div>
     </div>
-    <button class="lightbox-arrow lightbox-next" id="lightbox-next" aria-label="Siguiente imagen"><i
-        class="fa-solid fa-chevron-right"></i></button>
+    <button type="button" class="lightbox-arrow lightbox-next" id="lightbox-next" aria-label="Siguiente imagen"><i
+        class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
     <div class="lightbox-counter" id="lightbox-counter">1 / 7</div>
   </div>
 

@@ -7,9 +7,10 @@ document.addEventListener('DOMContentLoaded', () => {
   const menuToggle = document.getElementById('menu-toggle');
   const navLinks = document.querySelector('.nav-links');
   const navLinksList = document.querySelectorAll('.nav-link');
+  const scrollTopBtn = document.getElementById('scroll-top-btn');
   let lastScrollY = window.scrollY;
 
-  // Hiding navbar on scroll down, showing on scroll up
+  // Hiding navbar on scroll down, showing on scroll up, plus Scroll-to-Top visibility
   window.addEventListener('scroll', () => {
     if (window.scrollY > 50) {
       navbar.classList.add('scroll-up');
@@ -17,33 +18,58 @@ document.addEventListener('DOMContentLoaded', () => {
       navbar.classList.remove('scroll-up');
     }
 
-    if (window.scrollY > lastScrollY && window.scrollY > 150) {
+    if (window.scrollY > lastScrollY && window.scrollY > 150 && !navLinks.classList.contains('active')) {
       navbar.classList.add('scroll-down');
     } else {
       navbar.classList.remove('scroll-down');
     }
     lastScrollY = window.scrollY;
+
+    if (scrollTopBtn) {
+      if (window.scrollY > 400) {
+        scrollTopBtn.classList.add('visible');
+      } else {
+        scrollTopBtn.classList.remove('visible');
+      }
+    }
     
     highlightNavOnScroll();
-  });
+  }, { passive: true });
 
-  // Mobile Menu Toggle
-  menuToggle.addEventListener('click', () => {
-    navLinks.classList.toggle('active');
+  if (scrollTopBtn) {
+    scrollTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  // Mobile Menu Toggle with accessible aria-expanded
+  function setMobileMenuState(isOpen) {
+    navLinks.classList.toggle('active', isOpen);
+    menuToggle.setAttribute('aria-expanded', String(isOpen));
+    menuToggle.setAttribute('aria-label', isOpen ? 'Cerrar menú de navegación' : 'Abrir menú de navegación');
     const icon = menuToggle.querySelector('i');
-    if (navLinks.classList.contains('active')) {
-      icon.className = 'fa-solid fa-xmark';
-    } else {
-      icon.className = 'fa-solid fa-bars';
+    if (icon) {
+      icon.className = isOpen ? 'fa-solid fa-xmark' : 'fa-solid fa-bars';
     }
+  }
+
+  menuToggle.addEventListener('click', () => {
+    const willOpen = !navLinks.classList.contains('active');
+    setMobileMenuState(willOpen);
   });
 
-  // Close Mobile Menu on Link Click
+  // Close Mobile Menu on Link Click or Escape Key
   navLinksList.forEach(link => {
     link.addEventListener('click', () => {
-      navLinks.classList.remove('active');
-      menuToggle.querySelector('i').className = 'fa-solid fa-bars';
+      setMobileMenuState(false);
     });
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && navLinks.classList.contains('active')) {
+      setMobileMenuState(false);
+      menuToggle.focus();
+    }
   });
 
   // Highlight Nav Links on Scroll
@@ -70,14 +96,27 @@ document.addEventListener('DOMContentLoaded', () => {
   const terminalBody = document.getElementById('terminal-body');
   const terminalInput = document.getElementById('terminal-input');
 
-  // Focus terminal input on click anywhere inside the terminal
-  terminal.addEventListener('click', () => {
+  // Focus terminal input on click anywhere inside the terminal body
+  terminalBody.addEventListener('click', () => {
     terminalInput.focus();
   });
 
   // Command History
   let commandHistory = [];
   let historyIndex = -1;
+
+  // Quick-Action Command Chips
+  document.querySelectorAll('.cmd-chip').forEach(chip => {
+    chip.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const cmd = chip.getAttribute('data-cmd');
+      if (cmd) {
+        processCommand(cmd);
+        commandHistory.push(cmd);
+        historyIndex = commandHistory.length;
+      }
+    });
+  });
 
   terminalInput.addEventListener('keydown', (e) => {
     if (e.key === 'Enter') {
@@ -133,9 +172,9 @@ document.addEventListener('DOMContentLoaded', () => {
   &nbsp;&nbsp;<span class="text-cyan">clear</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Limpia la pantalla de la terminal.`);
     } else if (cleanCmd === 'about') {
       printOutput(`Damián Ezequiel Fernández - Estudiante de Licenciatura en Informática (UNLP).<br>
-Perfil proactivo y analítico orientado a desarrollo backend, arquitectura modular y gestión de proyectos (Project Management &amp; Scrum).<br>
-Experiencia práctica en Python, Java, APIs REST, servicios Cloud en AWS y análisis de datos, integrando IA Generativa (Gemini) en flujos técnicos y de gestión.<br>
-📍 Ubicación: Ensenada, Buenos Aires, Argentina.`);
+Perfil proactivo y analítico orientado a desarrollo backend, arquitectura modular y gestión ágil de proyectos (Project Management, Scrum &amp; Kanban).<br>
+Experiencia práctica en Python, Java, APIs REST, servicios Cloud en AWS, análisis de datos y herramientas de gestión como Jira, promoviendo el trabajo en equipo de alto rendimiento e integrando IA Generativa en flujos técnicos y operativos.<br>
+<i class="fa-solid fa-location-dot text-magenta" aria-hidden="true"></i> Ubicación: Ensenada, Buenos Aires, Argentina.`);
     } else if (cleanCmd === 'projects') {
       printOutput(`Proyectos destacados:<br><br>
   <span class="text-green font-mono">1. Mini-Football [Godot Engine, GDScript]</span><br>
@@ -157,28 +196,33 @@ Experiencia práctica en Python, Java, APIs REST, servicios Cloud en AWS y anál
       printOutput(`Fichero de competencias técnicas cargado:<br>
   &nbsp;&nbsp;- <span class="text-cyan">Lenguajes:</span> Python, Java, SQL, JavaScript, HTML5, CSS3, GDScript, Pascal<br>
   &nbsp;&nbsp;- <span class="text-cyan">Cloud &amp; Datos:</span> AWS Cloud &amp; Serverless, REST APIs, Flask, Pandas, SQLite<br>
-  &nbsp;&nbsp;- <span class="text-cyan">Gestión &amp; Ágil:</span> Project Management (Fundación YPF), Scrum, IA Generativa (Gemini)<br>
+  &nbsp;&nbsp;- <span class="text-cyan">Gestión &amp; Ágil:</span> Project Management (Fundación YPF - 36 hs), Scrum, Kanban, Jira, Trabajo en Equipo<br>
+  &nbsp;&nbsp;- <span class="text-cyan">IA &amp; Productividad:</span> Asistencia en flujos ágiles y estimaciones con Gemini / IA Generativa<br>
   &nbsp;&nbsp;- <span class="text-cyan">Herramientas:</span> Git, GitHub, GitLab, Postman, Godot Engine<br>
   &nbsp;&nbsp;- <span class="text-cyan">Idiomas:</span> Español (Nativo), Inglés (B1 - Intermedio / Técnico)`);
     } else if (cleanCmd === 'certificados' || cleanCmd === 'certs' || cleanCmd === 'certificaciones') {
       printOutput(`Certificaciones técnicas oficiales y verificables:<br><br>
-  <span class="text-yellow font-mono">1. Fundamentos de AWS: Cloud, Serverless y Operación</span><br>
+  <span class="text-yellow font-mono">1. Project Management + IA (36 Horas Sincrónicas)</span><br>
+  &nbsp;&nbsp;Emisor: Fundación YPF | Titular: Damián Ezequiel Fernández<br>
+  &nbsp;&nbsp;Fechas: 18 Ago 2026 – 09 Oct 2026 | Firma: Gustavo Schiappacasse (Director Ejecutivo)<br>
+  &nbsp;&nbsp;Ejes: Scrum, Kanban, Jira, Trabajo en Equipo, Optimización con IA<br><br>
+  <span class="text-yellow font-mono">2. Fundamentos de AWS: Cloud, Serverless y Operación</span><br>
   &nbsp;&nbsp;Emisor: Commit Academy | Titular: Damián Ezequiel Fernández<br>
   &nbsp;&nbsp;Credencial ID: <span class="font-mono text-cyan">cert_y9aBrU6p8h</span><br>
   &nbsp;&nbsp;Verificación: <a href="https://www.commitacademy.io/app/verify-certificate/cert_y9aBrU6p8h" target="_blank" class="text-cyan underline">Verificar en Commit Academy</a><br><br>
-  <span class="text-magenta font-mono">2. Inmersión Inteligencia Artificial en la Práctica</span><br>
+  <span class="text-magenta font-mono">3. Inmersión Inteligencia Artificial en la Práctica</span><br>
   &nbsp;&nbsp;Emisor: Daxus Latam (8 hs) | Titular: Damián Ezequiel Fernández<br>
   &nbsp;&nbsp;Fecha: Octubre 2026<br><br>
-  <span class="text-cyan font-mono">3. Domina la IA con Gemini</span><br>
+  <span class="text-cyan font-mono">4. Domina la IA con Gemini</span><br>
   &nbsp;&nbsp;Emisor: Santander Open Academy &amp; Google Gemini<br>
   &nbsp;&nbsp;Serial ID: <span class="font-mono text-cyan">OA-2026-0913003188378</span> (Septiembre 2026)<br><br>
-  <span class="text-yellow font-mono">4. Liderazgo</span><br>
+  <span class="text-yellow font-mono">5. Liderazgo</span><br>
   &nbsp;&nbsp;Emisor: Santander Open Academy | Titular: Damián Ezequiel Fernández<br>
   &nbsp;&nbsp;Serial ID: <span class="font-mono text-cyan">OA-2026-1008003302801</span> (Octubre 2026 | 8.0 hs)`);
     } else if (cleanCmd === 'education' || cleanCmd === 'formacion') {
       printOutput(`Trayectoria académica y formación continua:<br>
   &nbsp;&nbsp;◈ <span class="text-cyan">Licenciatura en Informática</span> — UNLP (2018 – Actualidad)<br>
-  &nbsp;&nbsp;◈ <span class="text-cyan">Project Management</span> — Fundación YPF (Ago 2026 – Sep 2026)<br>
+  &nbsp;&nbsp;◈ <span class="text-cyan">Project Management + IA</span> — Fundación YPF (18 Ago 2026 – 09 Oct 2026 | 36 hs sincrónicas)<br>
   &nbsp;&nbsp;◈ <span class="text-cyan">Análisis de Datos con Python</span> — Fundación CILSA (Jul 2026 – Sep 2026)<br>
   &nbsp;&nbsp;◈ <span class="text-cyan">Desarrollo Web Full Stack</span> — Fundación CILSA (Ago 2026 – Actualidad)`);
     } else if (cleanCmd === 'contact') {
@@ -433,10 +477,11 @@ Experiencia práctica en Python, Java, APIs REST, servicios Cloud en AWS y anál
   });
 
   /* ==========================================================================
-     5. Lightbox — Image Zoom Viewer
+     5. Lightbox — Image Zoom Viewer (with Caption & Focus Management)
      ========================================================================== */
   const lightboxOverlay = document.getElementById('lightbox-overlay');
   const lightboxImg     = document.getElementById('lightbox-img');
+  const lightboxCaption = document.getElementById('lightbox-caption');
   const lightboxClose   = document.getElementById('lightbox-close');
   const lightboxPrev    = document.getElementById('lightbox-prev');
   const lightboxNext    = document.getElementById('lightbox-next');
@@ -444,8 +489,10 @@ Experiencia práctica en Python, Java, APIs REST, servicios Cloud en AWS y anál
 
   let lbImages = [];   // array of { src, alt } for the current gallery
   let lbIndex  = 0;    // current position in lbImages
+  let lastFocusedElement = null;
 
   function openLightbox(images, startIndex) {
+    lastFocusedElement = document.activeElement;
     lbImages = images;
     lbIndex  = startIndex;
     renderLightbox();
@@ -458,12 +505,18 @@ Experiencia práctica en Python, Java, APIs REST, servicios Cloud en AWS y anál
   function closeLightbox() {
     lightboxOverlay.classList.remove('active');
     document.body.style.overflow = '';
+    if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') {
+      lastFocusedElement.focus();
+    }
   }
 
   function renderLightbox() {
     const item = lbImages[lbIndex];
     lightboxImg.src = item.src;
     lightboxImg.alt = item.alt;
+    if (lightboxCaption) {
+      lightboxCaption.textContent = item.alt || '';
+    }
     lightboxCounter.textContent = `${lbIndex + 1} / ${lbImages.length}`;
 
     // Show/hide arrows
@@ -502,7 +555,6 @@ Experiencia práctica en Python, Java, APIs REST, servicios Cloud en AWS y anál
         .filter(Boolean);
 
       // Find which image was clicked
-      const clickedSlide = clickedMedia.closest('.gallery-slide');
       const clickedImgSrc = clickedMedia.src;
       const startIndex = images.findIndex(img => img.src === clickedImgSrc);
 
@@ -510,7 +562,7 @@ Experiencia práctica en Python, Java, APIs REST, servicios Cloud en AWS y anál
     });
   });
 
-  // Attach click listeners to certificate previews and view buttons
+  // Attach click and keyboard listeners to certificate previews and view buttons
   const certElements = Array.from(document.querySelectorAll('.cert-card'));
   const certImages = certElements.map(card => {
     const img = card.querySelector('.cert-preview-trigger');
@@ -531,7 +583,14 @@ Experiencia práctica en Python, Java, APIs REST, servicios Cloud en AWS y anál
       openLightbox(certImages, index);
     };
 
-    if (triggerBox) triggerBox.addEventListener('click', handleOpen);
+    if (triggerBox) {
+      triggerBox.addEventListener('click', handleOpen);
+      triggerBox.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          handleOpen(e);
+        }
+      });
+    }
     if (viewBtn) viewBtn.addEventListener('click', handleOpen);
   });
 
@@ -545,12 +604,27 @@ Experiencia práctica en Python, Java, APIs REST, servicios Cloud en AWS y anál
     if (e.target === lightboxOverlay) closeLightbox();
   });
 
-  // Keyboard: Escape = close, ArrowLeft/Right = navigate
+  // Keyboard: Escape = close, ArrowLeft/Right = navigate, Tab = focus trap
   document.addEventListener('keydown', (e) => {
     if (!lightboxOverlay.classList.contains('active')) return;
     if (e.key === 'Escape')      { closeLightbox();    }
     if (e.key === 'ArrowLeft')   { lbNavigate(-1);     }
     if (e.key === 'ArrowRight')  { lbNavigate(1);      }
+    if (e.key === 'Tab') {
+      const focusable = [lightboxClose, lightboxPrev, lightboxNext].filter(
+        el => !el.classList.contains('hidden')
+      );
+      if (focusable.length === 0) return;
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (e.shiftKey && document.activeElement === first) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && document.activeElement === last) {
+        e.preventDefault();
+        first.focus();
+      }
+    }
   });
 
   // Touch swipe support for lightbox modal on mobile
@@ -580,6 +654,61 @@ Experiencia práctica en Python, Java, APIs REST, servicios Cloud en AWS y anál
       closeLightbox();
     }
   }, { passive: true });
+
+  /* ==========================================================================
+     6. Certificate Category Filter Tabs
+     ========================================================================== */
+  const filterButtons = document.querySelectorAll('.cert-filter-btn');
+  filterButtons.forEach(btn => {
+    const filterKey = btn.getAttribute('data-filter');
+    const countBadge = btn.querySelector('.filter-count');
+    if (countBadge) {
+      const matchingCount = filterKey === 'all'
+        ? certElements.length
+        : certElements.filter(card => (card.getAttribute('data-category') || '').split(/\s+/).includes(filterKey)).length;
+      countBadge.textContent = String(matchingCount);
+    }
+
+    btn.addEventListener('click', () => {
+      const selectedFilter = btn.getAttribute('data-filter');
+
+      filterButtons.forEach(b => {
+        const isActive = b === btn;
+        b.classList.toggle('active', isActive);
+        b.setAttribute('aria-selected', String(isActive));
+      });
+
+      certElements.forEach(card => {
+        const categories = (card.getAttribute('data-category') || '').split(/\s+/);
+        if (selectedFilter === 'all' || categories.includes(selectedFilter)) {
+          card.classList.remove('filtered-hide');
+        } else {
+          card.classList.add('filtered-hide');
+        }
+      });
+    });
+  });
+
+  /* ==========================================================================
+     7. Smooth Scroll Reveal Observer
+     ========================================================================== */
+  const revealTargets = document.querySelectorAll(
+    '.project-card, .cert-card, .edu-item, .pm-pillar-card, .contact-item, .skills-console'
+  );
+
+  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    revealTargets.forEach(el => el.classList.add('reveal-item'));
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('revealed');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+    revealTargets.forEach(el => revealObserver.observe(el));
+  }
 
 });
 
