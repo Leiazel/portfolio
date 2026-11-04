@@ -172,51 +172,62 @@ document.addEventListener('DOMContentLoaded', () => {
   &nbsp;&nbsp;<span class="text-cyan">clear</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Limpia la pantalla de la terminal.`);
     } else if (cleanCmd === 'about') {
       printOutput(`Damián Ezequiel Fernández - Estudiante de Licenciatura en Informática (UNLP).<br>
-Perfil proactivo y analítico orientado a desarrollo backend, arquitectura modular y gestión ágil de proyectos (Project Management, Scrum &amp; Kanban).<br>
+Perfil analítico y proactivo enfocado en desarrollo backend, agentes de voz en tiempo real (FastAPI + WebSockets) y gestión ágil de proyectos (Project Management, Scrum &amp; Kanban).<br>
+Contribuidor seleccionado oficialmente en <a href="https://hub.xerj.org/contributors/Leiazel" target="_blank" class="text-cyan underline">XERJ Corpus Hub</a> por la arquitectura abierta de su agente conversacional de voz.<br>
 Experiencia práctica en Python, Java, APIs REST, servicios Cloud en AWS, análisis de datos y herramientas de gestión como Jira, promoviendo el trabajo en equipo de alto rendimiento e integrando IA Generativa en flujos técnicos y operativos.<br>
 <i class="fa-solid fa-location-dot text-magenta" aria-hidden="true"></i> Ubicación: Ensenada, Buenos Aires, Argentina.`);
     } else if (cleanCmd === 'projects') {
       printOutput(`Proyectos destacados:<br><br>
-  <span class="text-green font-mono">1. Mini-Football [Godot Engine, GDScript]</span><br>
-  &nbsp;&nbsp;Videojuego completo de fútbol 2D con control fluido, modular y físicas.<br>
-  &nbsp;&nbsp;Repo: <a href="https://github.com/Leiazel/Mini-Football" target="_blank" class="text-cyan underline">github.com/Leiazel/Mini-Football</a><br><br>
-  <span class="text-green font-mono">2. Bob el Alquilador [Python, REST APIs, Scrum]</span><br>
+  <span class="text-green font-mono">1. Voice Agent AI — Trattoria Bella Vista [Python 3.12, FastAPI, WebSockets, Gemini, Whisper, Silero VAD]</span><br>
+  &nbsp;&nbsp;Agente de voz conversacional en tiempo real (latencia end-to-end ~565ms p50) para reservas gastronómicas, con barge-in y validación tipada Pydantic v2.<br>
+  &nbsp;&nbsp;🏆 <em>Selección Oficial en XERJ Corpus Hub</em> (commit 08673e9 indexado en corpus global abierto).<br>
+  &nbsp;&nbsp;Repo: <a href="https://github.com/Leiazel/voice-agent" target="_blank" class="text-cyan underline">github.com/Leiazel/voice-agent</a> | Hub: <a href="https://hub.xerj.org/contributors/Leiazel" target="_blank" class="text-cyan underline">hub.xerj.org/contributors/Leiazel</a><br><br>
+  <span class="text-green font-mono">2. Mini-Football &amp; Champions v2 [Godot Engine 4.3, GDScript]</span><br>
+  &nbsp;&nbsp;Videojuego completo de fútbol 2D con control fluido, físicas avanzadas y modo torneo de selecciones en Godot 4.3.<br>
+  &nbsp;&nbsp;Repo v1: <a href="https://github.com/Leiazel/Mini-Football" target="_blank" class="text-cyan underline">github.com/Leiazel/Mini-Football</a> | v2: <a href="https://github.com/Leiazel/mini-football-champions" target="_blank" class="text-cyan underline">github.com/Leiazel/mini-football-champions</a><br><br>
+  <span class="text-green font-mono">3. Bob el Alquilador [Python, REST APIs, Scrum]</span><br>
   &nbsp;&nbsp;Backend académico basado en patrones de diseño y OOP en Python.<br>
   &nbsp;&nbsp;Repo: <a href="https://github.com/juani48/IS2-BEA" target="_blank" class="text-cyan underline">github.com/juani48/IS2-BEA</a><br><br>
-  <span class="text-green font-mono">3. SICURA [React 19, TypeScript, Node.js, Express, MySQL]</span><br>
+  <span class="text-green font-mono">4. SICURA [React 19, TypeScript, Node.js, Express, MySQL]</span><br>
   &nbsp;&nbsp;Monorepo e-commerce de seguridad privada y productos ADT.<br>
   &nbsp;&nbsp;Repo: <a href="https://github.com/franpa13/sicura" target="_blank" class="text-cyan underline">github.com/franpa13/sicura</a><br><br>
-  <span class="text-green font-mono">4. ComfyChair [React, TypeScript, Tailwind CSS, Shadcn/ui] (En curso)</span><br>
+  <span class="text-green font-mono">5. ComfyChair [React, TypeScript, Tailwind CSS, Shadcn/ui] (En curso)</span><br>
   &nbsp;&nbsp;Proyecto académico en grupos (MAPAW - UNLP). Módulo asignado: Tareas de Administración (Admin/Chair), conferencias, sesiones, usuarios y corte de aceptación.<br>
   &nbsp;&nbsp;Repo: <a href="https://github.com/MAPAW-UNLP/comfy-chair-2026" target="_blank" class="text-cyan underline">github.com/MAPAW-UNLP/comfy-chair-2026</a><br><br>
-  <span class="text-green font-mono">5. Tienda DELB [HTML5, CSS3, JS, Bootstrap 5]</span><br>
+  <span class="text-green font-mono">6. Tienda DELB [HTML5, CSS3, JS, Bootstrap 5]</span><br>
   &nbsp;&nbsp;Catálogo web interactivo y pedidos para el programa Full Stack CILSA.<br>
   &nbsp;&nbsp;Repo: <a href="https://github.com/ludmirz/tienda-curso-Full-Stack" target="_blank" class="text-cyan underline">github.com/ludmirz/tienda-curso-Full-Stack</a>`);
     } else if (cleanCmd === 'skills') {
       printOutput(`Fichero de competencias técnicas cargado:<br>
-  &nbsp;&nbsp;- <span class="text-cyan">Lenguajes:</span> Python, Java, SQL, JavaScript, HTML5, CSS3, GDScript, Pascal<br>
-  &nbsp;&nbsp;- <span class="text-cyan">Cloud &amp; Datos:</span> AWS Cloud &amp; Serverless, REST APIs, Flask, Pandas, SQLite<br>
+  &nbsp;&nbsp;- <span class="text-cyan">Lenguajes:</span> Python 3.12, Java, SQL, JavaScript, HTML5, CSS3, GDScript, Pascal<br>
+  &nbsp;&nbsp;- <span class="text-cyan">Backend &amp; Audio AI:</span> FastAPI, WebSockets, Groq Whisper Large-v3, Silero VAD, Edge-TTS, Piper ONNX, Flask<br>
+  &nbsp;&nbsp;- <span class="text-cyan">Cloud &amp; Datos:</span> AWS Cloud &amp; Serverless, REST APIs, Pandas, SQLite, RDBMS<br>
   &nbsp;&nbsp;- <span class="text-cyan">Gestión &amp; Ágil:</span> Project Management (Fundación YPF - 36 hs), Scrum, Kanban, Jira, Trabajo en Equipo<br>
-  &nbsp;&nbsp;- <span class="text-cyan">IA &amp; Productividad:</span> Asistencia en flujos ágiles y estimaciones con Gemini / IA Generativa<br>
+  &nbsp;&nbsp;- <span class="text-cyan">Reconocimientos:</span> Selección Oficial XERJ Corpus Hub (arquitectura abierta para agentes de IA)<br>
   &nbsp;&nbsp;- <span class="text-cyan">Herramientas:</span> Git, GitHub, GitLab, Postman, Godot Engine<br>
   &nbsp;&nbsp;- <span class="text-cyan">Idiomas:</span> Español (Nativo), Inglés (B1 - Intermedio / Técnico)`);
     } else if (cleanCmd === 'certificados' || cleanCmd === 'certs' || cleanCmd === 'certificaciones') {
-      printOutput(`Certificaciones técnicas oficiales y verificables:<br><br>
-  <span class="text-yellow font-mono">1. Project Management + IA (36 Horas Sincrónicas)</span><br>
+      printOutput(`Certificaciones técnicas oficiales y credenciales verificables:<br><br>
+  <span class="text-yellow font-mono">1. Selección Oficial en XERJ Corpus Hub</span><br>
+  &nbsp;&nbsp;Plataforma: XERJ Corpus Hub (xerj.org) | Contribuidor: Damián Ezequiel Fernández<br>
+  &nbsp;&nbsp;Selección: Repository voice-agent (commit 08673e9, 18 archivos, 413 líneas Python)<br>
+  &nbsp;&nbsp;Eje: Arquitectura abierta de referencia para agentes de IA a nivel global<br>
+  &nbsp;&nbsp;Verificación: <a href="https://hub.xerj.org/contributors/Leiazel" target="_blank" class="text-cyan underline">hub.xerj.org/contributors/Leiazel</a><br><br>
+  <span class="text-yellow font-mono">2. Project Management + IA (36 Horas Sincrónicas)</span><br>
   &nbsp;&nbsp;Emisor: Fundación YPF | Titular: Damián Ezequiel Fernández<br>
   &nbsp;&nbsp;Fechas: 18 Ago 2026 – 09 Oct 2026 | Firma: Gustavo Schiappacasse (Director Ejecutivo)<br>
   &nbsp;&nbsp;Ejes: Scrum, Kanban, Jira, Trabajo en Equipo, Optimización con IA<br><br>
-  <span class="text-yellow font-mono">2. Fundamentos de AWS: Cloud, Serverless y Operación</span><br>
+  <span class="text-yellow font-mono">3. Fundamentos de AWS: Cloud, Serverless y Operación</span><br>
   &nbsp;&nbsp;Emisor: Commit Academy | Titular: Damián Ezequiel Fernández<br>
   &nbsp;&nbsp;Credencial ID: <span class="font-mono text-cyan">cert_y9aBrU6p8h</span><br>
   &nbsp;&nbsp;Verificación: <a href="https://www.commitacademy.io/app/verify-certificate/cert_y9aBrU6p8h" target="_blank" class="text-cyan underline">Verificar en Commit Academy</a><br><br>
-  <span class="text-magenta font-mono">3. Inmersión Inteligencia Artificial en la Práctica</span><br>
+  <span class="text-magenta font-mono">4. Inmersión Inteligencia Artificial en la Práctica</span><br>
   &nbsp;&nbsp;Emisor: Daxus Latam (8 hs) | Titular: Damián Ezequiel Fernández<br>
   &nbsp;&nbsp;Fecha: Octubre 2026<br><br>
-  <span class="text-cyan font-mono">4. Domina la IA con Gemini</span><br>
+  <span class="text-cyan font-mono">5. Domina la IA con Gemini</span><br>
   &nbsp;&nbsp;Emisor: Santander Open Academy &amp; Google Gemini<br>
   &nbsp;&nbsp;Serial ID: <span class="font-mono text-cyan">OA-2026-0913003188378</span> (Septiembre 2026)<br><br>
-  <span class="text-yellow font-mono">5. Liderazgo</span><br>
+  <span class="text-yellow font-mono">6. Liderazgo</span><br>
   &nbsp;&nbsp;Emisor: Santander Open Academy | Titular: Damián Ezequiel Fernández<br>
   &nbsp;&nbsp;Serial ID: <span class="font-mono text-cyan">OA-2026-1008003302801</span> (Octubre 2026 | 8.0 hs)`);
     } else if (cleanCmd === 'education' || cleanCmd === 'formacion') {

@@ -71,7 +71,7 @@
     <div class="hero-container">
       <div class="hero-info">
         <div class="status-badge" id="status-badge">
-          <span class="status-dot" aria-hidden="true"></span> Backend Developer &amp; Project Management
+          <span class="status-dot" aria-hidden="true"></span> Backend Developer · Voice AI &amp; Project Management
         </div>
         <h1 class="hero-title" id="hero-title">
           Hola, soy <span class="text-gradient">Damián Fernández</span>
@@ -80,22 +80,25 @@
           Estudiante de Licenciatura en Informática <span class="unlp-tag">@UNLP</span>
         </h2>
         <p class="hero-description">
-          Estudiante de Informática (UNLP) con perfil proactivo y metódico, enfocado en desarrollo backend, arquitectura
-          modular y gestión ágil de proyectos (Project Management, Scrum &amp; Kanban). Experiencia en coordinación de flujos de trabajo con Jira, trabajo en equipo multidisciplinario, diseño de APIs REST, servicios Cloud con AWS y análisis de datos, integrando Inteligencia Artificial para la optimización de procesos técnicos, estimaciones y entregas de alto valor.
+          Estudiante de Informática (UNLP) con perfil proactivo y analítico, enfocado en desarrollo backend, agentes de voz en tiempo real (FastAPI + WebSockets) y gestión ágil de proyectos (Project Management, Scrum &amp; Kanban). Experiencia en coordinación de flujos de trabajo con Jira, trabajo en equipo multidisciplinario, diseño de APIs REST y servicios Cloud con AWS. Contribuidor seleccionado oficialmente en <strong>XERJ Corpus Hub</strong> por la arquitectura abierta de su agente conversacional de voz.
         </p>
 
         <!-- Key Highlights Strip -->
         <div class="hero-metrics" aria-label="Indicadores clave de perfil">
           <div class="metric-pill">
+            <span class="metric-val font-mono">XERJ Hub</span>
+            <span class="metric-lbl">Selección de Arquitectura</span>
+          </div>
+          <div class="metric-pill">
             <span class="metric-val font-mono">PM + IA</span>
             <span class="metric-lbl">Certificado YPF (36h)</span>
           </div>
           <div class="metric-pill">
-            <span class="metric-val font-mono">Scrum &amp; Kanban</span>
-            <span class="metric-lbl">Gestión en Jira</span>
+            <span class="metric-val font-mono">Voice Agent</span>
+            <span class="metric-lbl">FastAPI + WebSockets</span>
           </div>
           <div class="metric-pill">
-            <span class="metric-val font-mono">5+</span>
+            <span class="metric-val font-mono">6</span>
             <span class="metric-lbl">Credenciales Oficiales</span>
           </div>
         </div>
@@ -148,10 +151,13 @@
             <div class="terminal-line">
               <span class="t-output font-secondary">
                 {<br>
-                &nbsp;&nbsp;"focus": ["Backend", "Project Management &amp; Agile", "Cloud AWS", "IA Generativa"],<br>
+                &nbsp;&nbsp;"status": "UNLP Computer Science Student | Backend &amp; AI Dev",<br>
+                &nbsp;&nbsp;"recognition": "XERJ Corpus Hub Official Contributor (commit 08673e9)",<br>
+                &nbsp;&nbsp;"featured_project": "Voice Agent AI (Trattoria Bella Vista)",<br>
+                &nbsp;&nbsp;"focus": ["Backend &amp; APIs", "Voice AI &amp; WebSockets", "Project Management &amp; Agile", "Cloud AWS"],<br>
                 &nbsp;&nbsp;"methodologies": ["Scrum", "Kanban", "Jira", "Trabajo en Equipo"],<br>
                 &nbsp;&nbsp;"languages": ["Python", "Java", "GDScript", "SQL", "JavaScript"],<br>
-                &nbsp;&nbsp;"certifications": ["Project Management + IA (Fundación YPF)", "AWS Cloud (Commit Academy)", "Domina la IA con Gemini", "IA en la Práctica (Daxus)", "Liderazgo (Santander)"],<br>
+                &nbsp;&nbsp;"certifications": ["Selección Oficial XERJ Corpus Hub", "Project Management + IA (Fundación YPF)", "AWS Cloud (Commit Academy)", "Domina la IA con Gemini", "IA en la Práctica (Daxus)", "Liderazgo (Santander)"],<br>
                 &nbsp;&nbsp;"location": "Ensenada, Buenos Aires, Argentina"<br>
                 }
               </span>
@@ -189,12 +195,80 @@
 
       <div class="projects-grid">
 
-        <!-- Project 1: Mini-Football -->
+        <!-- Project 1: Voice Agent AI (Trattoria Bella Vista) -->
+        <article class="project-card" id="project-voice-agent">
+          <div class="project-gallery-wrapper">
+            <div class="project-gallery" data-project="voice-agent">
+              <div class="gallery-track">
+                <div class="gallery-slide active">
+                  <img src="assets/voice_agent/1.png" alt="Trattoria Bella Vista - Interfaz interactiva de voz y asistente Leia" class="project-media">
+                </div>
+                <div class="gallery-slide">
+                  <img src="assets/voice_agent/2.png" alt="Llamada interactiva en tiempo real - Latencia 565ms, barge-in y llamada a herramientas Pydantic" class="project-media">
+                </div>
+                <div class="gallery-slide">
+                  <img src="assets/voice_agent/3.png" alt="Diagrama de arquitectura en 4 etapas asíncronas - VAD, STT, LLM y TTS" class="project-media">
+                </div>
+                <div class="gallery-slide">
+                  <img src="assets/voice_agent/4.png" alt="Métricas y benchmarks de latencia por componente - p50 y p95" class="project-media">
+                </div>
+                <div class="gallery-slide">
+                  <img src="assets/voice_agent/5.png" alt="Selección oficial en XERJ Corpus Hub - Commit verificado 08673e9" class="project-media">
+                </div>
+                <div class="gallery-slide">
+                  <img src="assets/voice_agent/6.png" alt="Suite de pruebas automatizadas y evaluación continua - 85 tests superados" class="project-media">
+                </div>
+              </div>
+
+              <!-- Controles de la Galería -->
+              <button type="button" class="gallery-arrow prev-arrow" aria-label="Imagen anterior"><i
+                  class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+              <button type="button" class="gallery-arrow next-arrow" aria-label="Siguiente imagen"><i
+                  class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+
+              <!-- Indicadores -->
+              <div class="gallery-indicators">
+                <span class="indicator active" data-index="0"></span>
+              </div>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-header-top">
+              <span class="project-category">Inteligencia Artificial &amp; Audio en Tiempo Real</span>
+              <span class="project-status-badge featured-award"><i class="fa-solid fa-trophy" aria-hidden="true"></i> Selección Oficial XERJ Hub</span>
+            </div>
+            <div class="project-title-row">
+              <h3 class="project-card-title">Voice Agent AI — Trattoria Bella Vista</h3>
+              <a href="https://github.com/Leiazel/voice-agent" target="_blank" rel="noopener noreferrer" class="project-title-github"
+                aria-label="Ver código en GitHub del Voice Agent"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+            </div>
+            <p class="project-description">
+              Agente de voz conversacional de producción para atención gastronómica y reservas telefónicas autónomas en tiempo real.
+              Diseñado con arquitectura asíncrona desacoplada de ultra-baja latencia (~565 ms p50 end-to-end), full-duplex sobre WebSockets,
+              interrupción inteligente de voz (<em>barge-in</em>), fallback de audio local tolerante a fallos, validación tipada con Pydantic v2
+              y suite de más de 85 tests automatizados. Seleccionado internacionalmente en el <strong>XERJ Corpus Hub</strong> como referencia de arquitectura abierta para agentes de IA.
+            </p>
+            <div class="project-tech-list">
+              <span class="tech-tag"><i class="fa-brands fa-python" aria-hidden="true"></i> Python 3.12</span>
+              <span class="tech-tag"><i class="fa-solid fa-bolt" aria-hidden="true"></i> FastAPI</span>
+              <span class="tech-tag"><i class="fa-solid fa-network-wired" aria-hidden="true"></i> WebSockets</span>
+              <span class="tech-tag"><i class="fa-solid fa-brain" aria-hidden="true"></i> Gemini Flash</span>
+              <span class="tech-tag"><i class="fa-solid fa-headphones" aria-hidden="true"></i> Groq Whisper</span>
+              <span class="tech-tag"><i class="fa-solid fa-volume-high" aria-hidden="true"></i> Edge-TTS &amp; Piper ONNX</span>
+              <span class="tech-tag"><i class="fa-solid fa-waveform-lines" aria-hidden="true"></i> Silero VAD</span>
+              <span class="tech-tag tag-xerj"><i class="fa-solid fa-award" aria-hidden="true"></i> XERJ Hub</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Leiazel/voice-agent" target="_blank" rel="noopener noreferrer" class="project-link-text"><i
+                  class="fa-brands fa-github" aria-hidden="true"></i> Repositorio GitHub <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              <a href="https://hub.xerj.org/contributors/Leiazel" target="_blank" rel="noopener noreferrer" class="project-link-text"><i
+                  class="fa-solid fa-award text-amber" aria-hidden="true"></i> Corpus XERJ Hub <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: Mini-Football -->
         <article class="project-card" id="project-mini-football">
-          <!-- GALERÍA MULTIMEDIA: Para agregar imágenes y videos propios:
-               1. Crea una subcarpeta en tu directorio: assets/projects/mini_football/
-               2. Guarda tus imágenes ahí (ej: captura1.png, captura2.png) y videos (ej: demo.mp4)
-               3. Modifica o descomenta los bloques de abajo para vincular tus nuevos archivos. -->
           <div class="project-gallery-wrapper">
             <div class="project-gallery" data-project="mini-football">
               <div class="gallery-track">
@@ -204,45 +278,34 @@
                   <img src="assets/mini_football/1.png" alt="Captura de Mini-Football" class="project-media">
                 </div>
 
-                <!-- Slide 2 (Ejemplo imagen comentada - quita los comentarios  y -->
-
+                <!-- Slide 2 -->
                 <div class="gallery-slide">
                   <img src="assets/mini_football/2.png" alt="Mini-Football Captura 2" class="project-media">
                 </div>
                 <div class="gallery-slide">
-                  <img src="assets/mini_football/3.png" alt="Mini-Football Captura 2" class="project-media">
+                  <img src="assets/mini_football/3.png" alt="Mini-Football Captura 3" class="project-media">
                 </div>
                 <div class="gallery-slide">
-                  <img src="assets/mini_football/4.png" alt="Mini-Football Captura 2" class="project-media">
+                  <img src="assets/mini_football/4.png" alt="Mini-Football Captura 4" class="project-media">
                 </div>
                 <div class="gallery-slide">
-                  <img src="assets/mini_football/5.png" alt="Mini-Football Captura 2" class="project-media">
+                  <img src="assets/mini_football/5.png" alt="Mini-Football Captura 5" class="project-media">
                 </div>
                 <div class="gallery-slide">
-                  <img src="assets/mini_football/6.png" alt="Mini-Football Captura 2" class="project-media">
+                  <img src="assets/mini_football/6.png" alt="Mini-Football Captura 6" class="project-media">
                 </div>
                 <div class="gallery-slide">
-                  <img src="assets/mini_football/7.png" alt="Mini-Football Captura 2" class="project-media">
+                  <img src="assets/mini_football/7.png" alt="Mini-Football Captura 7" class="project-media">
                 </div>
-
-                <!-- Slide 3 (Ejemplo video comentado) -->
-                <!--
-                <div class="gallery-slide">
-                  <video class="project-media" controls poster="assets/mini_football.png">
-                    <source src="assets/projects/mini_football/demo.mp4" type="video/mp4">
-                    Tu navegador no soporta la reproducción de video.
-                  </video>
-                </div>
-                -->
               </div>
 
               <!-- Controles de la Galería -->
               <button type="button" class="gallery-arrow prev-arrow" aria-label="Imagen anterior"><i
-                  class="fa-solid fa-chevron-left"></i></button>
+                  class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
               <button type="button" class="gallery-arrow next-arrow" aria-label="Siguiente imagen"><i
-                  class="fa-solid fa-chevron-right"></i></button>
+                  class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
 
-              <!-- Indicadores (se generan dinámicamente o se controlan en JS) -->
+              <!-- Indicadores -->
               <div class="gallery-indicators">
                 <span class="indicator active" data-index="0"></span>
               </div>
@@ -251,30 +314,31 @@
           <div class="project-content">
             <span class="project-category">Videojuego 2D</span>
             <div class="project-title-row">
-              <h3 class="project-card-title">Mini-Football</h3>
-              <a href="https://github.com/Leiazel/Mini-Football" target="_blank" class="project-title-github"
-                aria-label="Ver código en GitHub de Mini-Football"><i class="fa-brands fa-github"></i></a>
+              <h3 class="project-card-title">Mini-Football (v1 &amp; Champions v2)</h3>
+              <a href="https://github.com/Leiazel/Mini-Football" target="_blank" rel="noopener noreferrer" class="project-title-github"
+                aria-label="Ver código en GitHub de Mini-Football"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
             </div>
             <p class="project-description">
-              Videojuego completo de fútbol 2D desarrollado con Godot. Implementa físicas avanzadas aplicadas al
+              Videojuego completo de fútbol 2D desarrollado con Godot Engine. Implementa físicas aplicadas al
               movimiento del balón, comportamiento inteligente de juego y sistema de control fluido de los jugadores en
-              un entorno modular y escalable.
+              un entorno modular. Evolucionado a versión <strong>Champions (Godot 4.3)</strong> con modo torneo de selecciones.
             </p>
             <div class="project-tech-list">
-              <span class="tech-tag"><i class="fa-solid fa-gamepad"></i> Godot Engine</span>
-              <span class="tech-tag"><i class="fa-solid fa-code"></i> GDScript</span>
-              <span class="tech-tag"><i class="fa-brands fa-html5"></i> HTML</span>
-              <span class="tech-tag"><i class="fa-brands fa-css3-alt"></i> CSS</span>
-              <span class="tech-tag"><i class="fa-brands fa-git-alt"></i> Git</span>
+              <span class="tech-tag"><i class="fa-solid fa-gamepad" aria-hidden="true"></i> Godot 4.3</span>
+              <span class="tech-tag"><i class="fa-solid fa-code" aria-hidden="true"></i> GDScript</span>
+              <span class="tech-tag"><i class="fa-brands fa-html5" aria-hidden="true"></i> HTML5 Export</span>
+              <span class="tech-tag"><i class="fa-brands fa-git-alt" aria-hidden="true"></i> Git</span>
             </div>
             <div class="project-links">
-              <a href="https://github.com/Leiazel/Mini-Football" target="_blank" class="project-link-text"><i
-                  class="fa-brands fa-github"></i> Código Fuente <i class="fa-solid fa-arrow-right"></i></a>
+              <a href="https://github.com/Leiazel/Mini-Football" target="_blank" rel="noopener noreferrer" class="project-link-text"><i
+                  class="fa-brands fa-github" aria-hidden="true"></i> Repo v1 <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+              <a href="https://github.com/Leiazel/mini-football-champions" target="_blank" rel="noopener noreferrer" class="project-link-text"><i
+                  class="fa-solid fa-trophy text-amber" aria-hidden="true"></i> Champions v2 <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
             </div>
           </div>
         </article>
 
-        <!-- Project 2: Bob el Alquilador -->
+        <!-- Project 3: Bob el Alquilador -->
         <article class="project-card" id="project-bob-alquilador">
           <!-- GALERÍA MULTIMEDIA: Para agregar imágenes y videos propios:
                1. Crea una subcarpeta en tu directorio: assets/projects/bob_alquilador/
@@ -358,7 +422,7 @@
           </div>
         </article>
 
-        <!-- Project 3: SICURA -->
+        <!-- Project 4: SICURA -->
         <article class="project-card" id="project-sicura">
           <div class="project-gallery-wrapper">
             <div class="project-gallery" data-project="sicura">
@@ -406,7 +470,7 @@
           </div>
         </article>
 
-        <!-- Project 4: ComfyChair -->
+        <!-- Project 5: ComfyChair -->
         <article class="project-card" id="project-comfychair">
           <div class="project-gallery-wrapper">
             <div class="project-gallery" data-project="comfychair">
@@ -486,7 +550,7 @@
           </div>
         </article>
 
-        <!-- Project 5: Tienda DELB Full Stack -->
+        <!-- Project 6: Tienda DELB Full Stack -->
         <article class="project-card" id="project-tienda-fullstack">
           <div class="project-gallery-wrapper">
             <div class="project-gallery" data-project="tienda-fullstack">
@@ -599,8 +663,20 @@
                   <span class="skill-label">AWS Cloud</span>
                 </div>
                 <div class="skill-icon-card">
+                  <div class="skill-icon"><i class="fa-solid fa-bolt text-cyan"></i></div>
+                  <span class="skill-label">FastAPI</span>
+                </div>
+                <div class="skill-icon-card">
+                  <div class="skill-icon"><i class="fa-solid fa-network-wired text-magenta"></i></div>
+                  <span class="skill-label">WebSockets</span>
+                </div>
+                <div class="skill-icon-card">
                   <div class="skill-icon"><i class="fa-solid fa-gears text-green"></i></div>
                   <span class="skill-label">REST APIs</span>
+                </div>
+                <div class="skill-icon-card">
+                  <div class="skill-icon"><i class="fa-solid fa-headphones text-yellow"></i></div>
+                  <span class="skill-label">Audio AI / Whisper</span>
                 </div>
                 <div class="skill-icon-card">
                   <div class="skill-icon"><i class="fa-solid fa-flask text-magenta"></i></div>
@@ -762,13 +838,13 @@
       <!-- Certificate Category Filters -->
       <div class="cert-filters" role="tablist" aria-label="Filtrar certificaciones por área">
         <button type="button" class="cert-filter-btn active" data-filter="all" role="tab" aria-selected="true">
-          <i class="fa-solid fa-layer-group" aria-hidden="true"></i> Todas <span class="filter-count">5</span>
+          <i class="fa-solid fa-layer-group" aria-hidden="true"></i> Todas <span class="filter-count">6</span>
         </button>
         <button type="button" class="cert-filter-btn" data-filter="pm" role="tab" aria-selected="false">
           <i class="fa-solid fa-diagram-project" aria-hidden="true"></i> Project Management &amp; Liderazgo <span class="filter-count">2</span>
         </button>
         <button type="button" class="cert-filter-btn" data-filter="ai" role="tab" aria-selected="false">
-          <i class="fa-solid fa-brain" aria-hidden="true"></i> Inteligencia Artificial <span class="filter-count">3</span>
+          <i class="fa-solid fa-brain" aria-hidden="true"></i> Inteligencia Artificial <span class="filter-count">4</span>
         </button>
         <button type="button" class="cert-filter-btn" data-filter="cloud" role="tab" aria-selected="false">
           <i class="fa-brands fa-aws" aria-hidden="true"></i> Cloud &amp; AWS <span class="filter-count">1</span>
@@ -778,7 +854,57 @@
       <!-- Certificates Cards Grid -->
       <div class="certificates-grid" id="certificates-grid">
 
-        <!-- Cert 1: Project Management + IA - Fundación YPF -->
+        <!-- Cert 1: Selección Oficial XERJ Corpus Hub -->
+        <article class="cert-card" id="cert-xerj-hub" data-category="ai">
+          <div class="cert-badge-strip">
+            <span class="cert-tag tag-xerj"><i class="fa-solid fa-award" aria-hidden="true"></i> Reconocimiento XERJ Hub</span>
+            <span class="cert-verified"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Arquitectura Seleccionada</span>
+          </div>
+          <div class="cert-preview-box" role="button" tabindex="0" aria-label="Ampliar comprobante de selección oficial en XERJ Corpus Hub">
+            <img src="assets/certificates/reconocimiento_xerj_corpus_hub_damian_fernandez.png"
+              alt="Reconocimiento Internacional XERJ Corpus Hub - Arquitectura Seleccionada - Damián Ezequiel Fernández"
+              class="cert-img cert-preview-trigger" loading="lazy"
+              data-full="assets/certificates/reconocimiento_xerj_corpus_hub_damian_fernandez.png"
+              data-title="Selección Oficial XERJ Corpus Hub — Damián Ezequiel Fernández (voice-agent commit 08673e9)">
+            <div class="cert-overlay">
+              <span class="cert-zoom-btn"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i> Ampliar Registro</span>
+            </div>
+          </div>
+          <div class="cert-content">
+            <div class="cert-issuer-row">
+              <span class="cert-issuer"><i class="fa-solid fa-globe text-cyan" aria-hidden="true"></i> XERJ Corpus Hub</span>
+              <span class="cert-date font-mono">30 Oct 2026</span>
+            </div>
+            <h3 class="cert-title">Selección Oficial en XERJ Corpus Hub</h3>
+            <p class="cert-holder"><i class="fa-solid fa-user-check text-magenta" aria-hidden="true"></i> Contribuidor: <strong>Damián Ezequiel Fernández</strong></p>
+            <p class="cert-desc">
+              Reconocimiento internacional oficial como Contribuidor Seleccionado en el <strong>XERJ Corpus Hub</strong> (<em>xerj.org</em>). La arquitectura y código fuente del repositorio <code>voice-agent</code> (commit <code>08673e9</code>: 18 archivos, 413 líneas Python) fue evaluada, seleccionada e indexada en el corpus global abierto de memoria y buenas prácticas para agentes de código con Inteligencia Artificial.
+            </p>
+            <div class="cert-metadata">
+              <div class="cert-meta-item">
+                <span class="meta-label">Corpus &amp; Commit:</span>
+                <span class="meta-val font-mono">leiazel--voice-agent / 08673e9</span>
+              </div>
+              <div class="cert-meta-item">
+                <span class="meta-label">Indexación:</span>
+                <span class="meta-val font-mono">hub.xerj.org (Verificado)</span>
+              </div>
+            </div>
+            <div class="cert-actions">
+              <button type="button" class="btn-cert btn-cert-verify cert-view-action"
+                data-src="assets/certificates/reconocimiento_xerj_corpus_hub_damian_fernandez.png"
+                data-alt="Reconocimiento Internacional XERJ Corpus Hub - Damián Ezequiel Fernández" id="btn-view-xerj">
+                <i class="fa-solid fa-eye" aria-hidden="true"></i> Ver Captura Oficial
+              </button>
+              <a href="https://hub.xerj.org/contributors/Leiazel" target="_blank" rel="noopener noreferrer"
+                class="btn-cert btn-cert-download" id="btn-link-xerj" style="border-color: rgba(185, 28, 28, 0.4);">
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Perfil Hub
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Cert 2: Project Management + IA - Fundación YPF -->
         <article class="cert-card" id="cert-ypf-pm" data-category="pm ai">
           <div class="cert-badge-strip">
             <span class="cert-tag tag-ypf"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i> Project Management + IA</span>
@@ -832,7 +958,7 @@
           </div>
         </article>
 
-        <!-- Cert 2: AWS Commit Academy -->
+        <!-- Cert 3: AWS Commit Academy -->
         <article class="cert-card" id="cert-aws" data-category="cloud">
           <div class="cert-badge-strip">
             <span class="cert-tag tag-cloud"><i class="fa-brands fa-aws" aria-hidden="true"></i> AWS Cloud &amp; Serverless</span>
@@ -884,7 +1010,7 @@
           </div>
         </article>
 
-        <!-- Cert 3: Daxus Latam IA en la Práctica -->
+        <!-- Cert 4: Daxus Latam IA en la Práctica -->
         <article class="cert-card" id="cert-daxus-ia" data-category="ai">
           <div class="cert-badge-strip">
             <span class="cert-tag tag-ai"><i class="fa-solid fa-brain" aria-hidden="true"></i> IA en la Práctica</span>
@@ -937,7 +1063,7 @@
           </div>
         </article>
 
-        <!-- Cert 4: Santander & Google Domina la IA con Gemini -->
+        <!-- Cert 5: Santander & Google Domina la IA con Gemini -->
         <article class="cert-card" id="cert-gemini" data-category="ai">
           <div class="cert-badge-strip">
             <span class="cert-tag tag-google"><i class="fa-brands fa-google" aria-hidden="true"></i> Santander &amp; Google Gemini</span>
@@ -991,7 +1117,7 @@
           </div>
         </article>
 
-        <!-- Cert 5: Santander Liderazgo -->
+        <!-- Cert 6: Santander Liderazgo -->
         <article class="cert-card" id="cert-liderazgo" data-category="pm">
           <div class="cert-badge-strip">
             <span class="cert-tag tag-leader"><i class="fa-solid fa-users-gear" aria-hidden="true"></i> Liderazgo &amp; Gestión</span>
