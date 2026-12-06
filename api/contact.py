@@ -33,16 +33,23 @@ class handler(BaseHTTPRequestHandler):
         password = os.environ.get('PASSWORD', '')
         if not password:
             self._respond(500, {'error': 'PASSWORD no configurado en variables de entorno.'})
+            self._respond(500, {'error': 'PASSWORD no configurado en variables de entorno de Vercel.'})
             return
 
         try:
             email_sender   = 'correos.fzdamian99@gmail.com'
             email_receiver = 'leiazel.412@gmail.com'
+            email_sender   = os.environ.get('SENDER_EMAIL', 'correos.fzdamian99@gmail.com')
+            email_receiver = os.environ.get('RECEIVER_EMAIL', 'Fz.damian99@gmail.com')
+
+            sender_email = (data.get('email') or '').strip()
 
             em = EmailMessage()
             em['From']    = email_sender
             em['To']      = email_receiver
             em['Subject'] = subject
+            if sender_email:
+                em['Reply-To'] = sender_email
             em.set_content(body)
 
             context = ssl.create_default_context()
@@ -51,9 +58,11 @@ class handler(BaseHTTPRequestHandler):
                 smtp.send_message(em)
 
             self._respond(200, {'message': 'Mensaje enviado correctamente.'})
+            self._respond(200, {'message': 'Mensaje enviado correctamente a Fz.damian99@gmail.com.'})
 
         except smtplib.SMTPAuthenticationError:
             self._respond(500, {'error': 'Error de autenticación SMTP. Verificá la contraseña de aplicación.'})
+            self._respond(500, {'error': 'Error de autenticación SMTP. Verificá que la contraseña en PASSWORD sea una contraseña de aplicación de 16 caracteres de Google.'})
         except Exception as exc:
             self._respond(500, {'error': f'Error al enviar el mail: {str(exc)}'})
 

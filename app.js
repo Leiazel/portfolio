@@ -171,10 +171,10 @@ document.addEventListener('DOMContentLoaded', () => {
   &nbsp;&nbsp;<span class="text-cyan">cv</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Descarga del CV actualizado 2026 en PDF.<br>
   &nbsp;&nbsp;<span class="text-cyan">clear</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- Limpia la pantalla de la terminal.`);
     } else if (cleanCmd === 'about') {
-      printOutput(`Damián Ezequiel Fernández - Estudiante de Licenciatura en Informática (UNLP).<br>
-Perfil analítico y proactivo enfocado en desarrollo backend, agentes de voz en tiempo real (FastAPI + WebSockets) y gestión ágil de proyectos (Project Management, Scrum &amp; Kanban).<br>
+      printOutput(`Damián Ezequiel Fernández — AI Solutions Developer &amp; Estudiante avanzado de Licenciatura en Informática (UNLP).<br>
+Especializado en el diseño e implementación de soluciones con Inteligencia Artificial orientadas a producción: sistemas RAG híbridos, agentes conversacionales de voz en tiempo real (FastAPI + WebSockets), Function Calling, guardrails y desarrollo Full Stack.<br>
 Contribuidor seleccionado oficialmente en <a href="https://hub.xerj.org/contributors/Leiazel" target="_blank" class="text-cyan underline">XERJ Corpus Hub</a> por la arquitectura abierta de su agente conversacional de voz.<br>
-Experiencia práctica en Python, Java, APIs REST, servicios Cloud en AWS, análisis de datos y herramientas de gestión como Jira, promoviendo el trabajo en equipo de alto rendimiento e integrando IA Generativa en flujos técnicos y operativos.<br>
+Certificado en Análisis de Datos con Python (Fundación CILSA), Project Management + IA (Fundación YPF) y Fundamentos de AWS (Commit Academy).<br>
 <i class="fa-solid fa-location-dot text-magenta" aria-hidden="true"></i> Ubicación: Ensenada, Buenos Aires, Argentina.`);
     } else if (cleanCmd === 'projects') {
       printOutput(`Proyectos destacados:<br><br>
@@ -189,52 +189,48 @@ Experiencia práctica en Python, Java, APIs REST, servicios Cloud en AWS, análi
   &nbsp;&nbsp;Backend académico basado en patrones de diseño y OOP en Python.<br>
   &nbsp;&nbsp;Repo: <a href="https://github.com/juani48/IS2-BEA" target="_blank" class="text-cyan underline">github.com/juani48/IS2-BEA</a><br><br>
   <span class="text-green font-mono">4. SICURA [React 19, TypeScript, Node.js, Express, MySQL]</span><br>
-  &nbsp;&nbsp;Monorepo e-commerce de seguridad privada y productos ADT.<br>
+  &nbsp;&nbsp;Plataforma web e-commerce y cotizador guiado para empresa de seguridad privada y partner oficial ADT.<br>
   &nbsp;&nbsp;Repo: <a href="https://github.com/franpa13/sicura" target="_blank" class="text-cyan underline">github.com/franpa13/sicura</a><br><br>
   <span class="text-green font-mono">5. ComfyChair [React, TypeScript, Tailwind CSS, Shadcn/ui] (En curso)</span><br>
   &nbsp;&nbsp;Proyecto académico en grupos (MAPAW - UNLP). Módulo asignado: Tareas de Administración (Admin/Chair), conferencias, sesiones, usuarios y corte de aceptación.<br>
   &nbsp;&nbsp;Repo: <a href="https://github.com/MAPAW-UNLP/comfy-chair-2026" target="_blank" class="text-cyan underline">github.com/MAPAW-UNLP/comfy-chair-2026</a><br><br>
-  <span class="text-green font-mono">6. Tienda DELB [HTML5, CSS3, JS, Bootstrap 5]</span><br>
-  &nbsp;&nbsp;Catálogo web interactivo y pedidos para el programa Full Stack CILSA.<br>
-  &nbsp;&nbsp;Repo: <a href="https://github.com/ludmirz/tienda-curso-Full-Stack" target="_blank" class="text-cyan underline">github.com/ludmirz/tienda-curso-Full-Stack</a>`);
+  <span class="text-green font-mono">6. L&amp;D™ Streetwear &amp; Footwear [React 19, Vite 6, Node.js, Express 5, MySQL 8.0, JWT]</span><br>
+  &nbsp;&nbsp;E-commerce Full Stack unificado (TFI Full Stack CILSA): API REST modular, base relacional de 9 tablas, checkout transaccional, Google Sign-In y 28 tests automatizados.<br>
+  &nbsp;&nbsp;Repo: <a href="https://github.com/Leiazel/tienda-curso-full-stack" target="_blank" class="text-cyan underline">github.com/Leiazel/tienda-curso-full-stack</a>`);
     } else if (cleanCmd === 'skills') {
       printOutput(`Fichero de competencias técnicas cargado:<br>
-  &nbsp;&nbsp;- <span class="text-cyan">Lenguajes:</span> Python 3.12, Java, SQL, JavaScript, HTML5, CSS3, GDScript, Pascal<br>
-  &nbsp;&nbsp;- <span class="text-cyan">Backend &amp; Audio AI:</span> FastAPI, WebSockets, Groq Whisper Large-v3, Silero VAD, Edge-TTS, Piper ONNX, Flask<br>
-  &nbsp;&nbsp;- <span class="text-cyan">Cloud &amp; Datos:</span> AWS Cloud &amp; Serverless, REST APIs, Pandas, SQLite, RDBMS<br>
-  &nbsp;&nbsp;- <span class="text-cyan">Gestión &amp; Ágil:</span> Project Management (Fundación YPF - 36 hs), Scrum, Kanban, Jira, Trabajo en Equipo<br>
+  &nbsp;&nbsp;- <span class="text-cyan">IA, LLMs &amp; Voice:</span> RAG Híbrido (FTS5/BM25 + RRF), FastEmbed ONNX, Gemini API, Ollama, Function Calling, Guardrails, Whisper, Silero VAD, MCP<br>
+  &nbsp;&nbsp;- <span class="text-cyan">Backend &amp; Lenguajes:</span> Python 3.12, FastAPI, WebSockets, Pydantic v2, Node.js, Express 5, TypeScript, JavaScript, Java, SQL, GDScript<br>
+  &nbsp;&nbsp;- <span class="text-cyan">Datos &amp; Cloud:</span> Análisis de Datos con Python (CILSA), Pandas, SQLite (WAL), MySQL 8.0, PostgreSQL, AWS Cloud &amp; Serverless, Pytest<br>
+  &nbsp;&nbsp;- <span class="text-cyan">Gestión &amp; Ágil:</span> Project Management + IA (Fundación YPF - 36 hs), Scrum, Kanban, Jira, Trabajo en Equipo<br>
   &nbsp;&nbsp;- <span class="text-cyan">Reconocimientos:</span> Selección Oficial XERJ Corpus Hub (arquitectura abierta para agentes de IA)<br>
-  &nbsp;&nbsp;- <span class="text-cyan">Herramientas:</span> Git, GitHub, GitLab, Postman, Godot Engine<br>
   &nbsp;&nbsp;- <span class="text-cyan">Idiomas:</span> Español (Nativo), Inglés (B1 - Intermedio / Técnico)`);
     } else if (cleanCmd === 'certificados' || cleanCmd === 'certs' || cleanCmd === 'certificaciones') {
-      printOutput(`Certificaciones técnicas oficiales y credenciales verificables:<br><br>
+      printOutput(`Certificaciones técnicas oficiales y credenciales verificables (7):<br><br>
   <span class="text-yellow font-mono">1. Selección Oficial en XERJ Corpus Hub</span><br>
   &nbsp;&nbsp;Plataforma: XERJ Corpus Hub (xerj.org) | Contribuidor: Damián Ezequiel Fernández<br>
   &nbsp;&nbsp;Selección: Repository voice-agent (commit 08673e9, 18 archivos, 413 líneas Python)<br>
-  &nbsp;&nbsp;Eje: Arquitectura abierta de referencia para agentes de IA a nivel global<br>
   &nbsp;&nbsp;Verificación: <a href="https://hub.xerj.org/contributors/Leiazel" target="_blank" class="text-cyan underline">hub.xerj.org/contributors/Leiazel</a><br><br>
-  <span class="text-yellow font-mono">2. Project Management + IA (36 Horas Sincrónicas)</span><br>
+  <span class="text-cyan font-mono">2. Análisis de Datos con Python (36 Horas)</span><br>
+  &nbsp;&nbsp;Emisor: Fundación CILSA &amp; Banco Galicia | Titular: Damián Ezequiel Fernández<br>
+  &nbsp;&nbsp;Fechas: 16 Jul 2026 – 01 Oct 2026 | Modalidad Virtual | Capacitador: Nahuel González<br><br>
+  <span class="text-yellow font-mono">3. Project Management + IA (36 Horas Sincrónicas)</span><br>
   &nbsp;&nbsp;Emisor: Fundación YPF | Titular: Damián Ezequiel Fernández<br>
-  &nbsp;&nbsp;Fechas: 18 Ago 2026 – 09 Oct 2026 | Firma: Gustavo Schiappacasse (Director Ejecutivo)<br>
-  &nbsp;&nbsp;Ejes: Scrum, Kanban, Jira, Trabajo en Equipo, Optimización con IA<br><br>
-  <span class="text-yellow font-mono">3. Fundamentos de AWS: Cloud, Serverless y Operación</span><br>
-  &nbsp;&nbsp;Emisor: Commit Academy | Titular: Damián Ezequiel Fernández<br>
-  &nbsp;&nbsp;Credencial ID: <span class="font-mono text-cyan">cert_y9aBrU6p8h</span><br>
+  &nbsp;&nbsp;Fechas: 18 Ago 2026 – 09 Oct 2026 | Firma: Gustavo Schiappacasse (Director Ejecutivo)<br><br>
+  <span class="text-yellow font-mono">4. Fundamentos de AWS: Cloud, Serverless y Operación</span><br>
+  &nbsp;&nbsp;Emisor: Commit Academy | Credencial ID: <span class="font-mono text-cyan">cert_y9aBrU6p8h</span><br>
   &nbsp;&nbsp;Verificación: <a href="https://www.commitacademy.io/app/verify-certificate/cert_y9aBrU6p8h" target="_blank" class="text-cyan underline">Verificar en Commit Academy</a><br><br>
-  <span class="text-magenta font-mono">4. Inmersión Inteligencia Artificial en la Práctica</span><br>
-  &nbsp;&nbsp;Emisor: Daxus Latam (8 hs) | Titular: Damián Ezequiel Fernández<br>
-  &nbsp;&nbsp;Fecha: Octubre 2026<br><br>
-  <span class="text-cyan font-mono">5. Domina la IA con Gemini</span><br>
-  &nbsp;&nbsp;Emisor: Santander Open Academy &amp; Google Gemini<br>
-  &nbsp;&nbsp;Serial ID: <span class="font-mono text-cyan">OA-2026-0913003188378</span> (Septiembre 2026)<br><br>
-  <span class="text-yellow font-mono">6. Liderazgo</span><br>
-  &nbsp;&nbsp;Emisor: Santander Open Academy | Titular: Damián Ezequiel Fernández<br>
-  &nbsp;&nbsp;Serial ID: <span class="font-mono text-cyan">OA-2026-1008003302801</span> (Octubre 2026 | 8.0 hs)`);
+  <span class="text-magenta font-mono">5. Inmersión Inteligencia Artificial en la Práctica</span><br>
+  &nbsp;&nbsp;Emisor: Daxus Latam (8 hs) | Fecha: Octubre 2026<br><br>
+  <span class="text-cyan font-mono">6. Domina la IA con Gemini</span><br>
+  &nbsp;&nbsp;Emisor: Santander Open Academy &amp; Google Gemini | Serial ID: <span class="font-mono text-cyan">OA-2026-0913003188378</span><br><br>
+  <span class="text-yellow font-mono">7. Liderazgo</span><br>
+  &nbsp;&nbsp;Emisor: Santander Open Academy (8.0 hs) | Serial ID: <span class="font-mono text-cyan">OA-2026-1008003302801</span>`);
     } else if (cleanCmd === 'education' || cleanCmd === 'formacion') {
       printOutput(`Trayectoria académica y formación continua:<br>
   &nbsp;&nbsp;◈ <span class="text-cyan">Licenciatura en Informática</span> — UNLP (2018 – Actualidad)<br>
-  &nbsp;&nbsp;◈ <span class="text-cyan">Project Management + IA</span> — Fundación YPF (18 Ago 2026 – 09 Oct 2026 | 36 hs sincrónicas)<br>
-  &nbsp;&nbsp;◈ <span class="text-cyan">Análisis de Datos con Python</span> — Fundación CILSA (Jul 2026 – Sep 2026)<br>
+  &nbsp;&nbsp;◈ <span class="text-cyan">Project Management + IA</span> — Fundación YPF (18 Ago 2026 – 09 Oct 2026 | 36 hs · Certificado)<br>
+  &nbsp;&nbsp;◈ <span class="text-cyan">Análisis de Datos con Python</span> — Fundación CILSA (16 Jul 2026 – 01 Oct 2026 | 36 hs · Certificado)<br>
   &nbsp;&nbsp;◈ <span class="text-cyan">Desarrollo Web Full Stack</span> — Fundación CILSA (Ago 2026 – Actualidad)`);
     } else if (cleanCmd === 'contact') {
       printOutput(`Información de contacto oficial:<br>
@@ -243,11 +239,10 @@ Experiencia práctica en Python, Java, APIs REST, servicios Cloud en AWS, análi
   &nbsp;&nbsp;- <span class="text-cyan">LinkedIn:</span> <a href="https://www.linkedin.com/in/fz-damian99" target="_blank" class="text-cyan">linkedin.com/in/fz-damian99</a><br>
   &nbsp;&nbsp;- <span class="text-cyan">GitHub:</span> <a href="https://github.com/Leiazel" target="_blank" class="text-cyan">github.com/Leiazel</a>`);
     } else if (cleanCmd === 'cv') {
-      printOutput(`<span class="text-green">Iniciando descarga de CV actualizado en formato PDF...</span>`);
-      // Trigger download
+      printOutput(`<span class="text-green">Iniciando descarga de CV actualizado (AI Solutions Developer) en formato PDF...</span>`);
       const link = document.createElement('a');
-      link.href = 'CV%20-%20Fernandez,%20Damian%20Ezequiel%202026.pdf';
-      link.download = 'CV - Fernandez, Damian Ezequiel 2026.pdf';
+      link.href = 'CV%20-%20Fernandez,%20Damian%20Ezequiel.pdf';
+      link.download = 'CV - Fernandez, Damian Ezequiel - AI Solutions.pdf';
       link.click();
     } else if (cleanCmd === 'clear') {
       clearTerminal();
@@ -325,23 +320,26 @@ Experiencia práctica en Python, Java, APIs REST, servicios Cloud en AWS, análi
           headers: {
             'Content-Type': 'application/json'
           },
-          body: JSON.stringify({ subject, body })
+          body: JSON.stringify({ name, email, subject, body })
         });
 
+        const text = await response.text();
+        let result = {};
+        try { result = JSON.parse(text); } catch (err) { result = { message: text }; }
+
         if (response.ok) {
-          const text = await response.text();
-          let result = {};
-          try { result = JSON.parse(text); } catch (err) { result = { message: text }; }
           delivered = true;
           feedbackMsg = result.message || 'Mensaje enviado exitosamente.';
+        } else {
+          console.warn('Backend /api/contact devolvió error:', response.status, result);
         }
       } catch (err) {
         // Backend not available or 404, fallback to client-side FormSubmit below
-        console.warn('Backend /api/contact no disponible, probando servicio estático...', err);
+        console.warn('Backend /api/contact no disponible, probando servicio alternativo...', err);
       }
     }
 
-    // 2. If not delivered (e.g. GitHub Pages static deploy or local static), send via FormSubmit.co AJAX
+    // 2. If not delivered (e.g. GitHub Pages static deploy, local static or backend error), send via FormSubmit.co AJAX
     if (!delivered) {
       try {
         const fsResponse = await fetch('https://formsubmit.co/ajax/Fz.damian99@gmail.com', {
@@ -359,13 +357,18 @@ Experiencia práctica en Python, Java, APIs REST, servicios Cloud en AWS, análi
           })
         });
 
-        if (fsResponse.ok) {
+        const fsData = await fsResponse.json().catch(() => ({}));
+        if (fsResponse.ok && (fsData.success === 'true' || fsData.success === true)) {
           delivered = true;
           feedbackMsg = 'Mensaje transmitido y enviado a Fz.damian99@gmail.com con éxito.';
+        } else if (fsData.message && fsData.message.toLowerCase().includes('activate')) {
+          delivered = true;
+          feedbackMsg = 'FormSubmit requiere activación única. Por favor abre el correo de confirmación enviado a Fz.damian99@gmail.com.';
         } else {
-          throw new Error('Servicio de correo externo no respondió.');
+          throw new Error((fsData && fsData.message) || 'Servicio de correo externo no respondió.');
         }
       } catch (fsError) {
+        console.warn('Fallo FormSubmit, usando mailto:', fsError);
         // 3. Ultimate Fallback: open mailto
         window.location.href = `mailto:Fz.damian99@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
         delivered = true;
@@ -403,6 +406,12 @@ Experiencia práctica en Python, Java, APIs REST, servicios Cloud en AWS, análi
     // Show arrows
     prevBtn.classList.add('visible');
     nextBtn.classList.add('visible');
+
+    // Add slide counter badge (e.g. 1 / 6)
+    const countBadge = document.createElement('span');
+    countBadge.className = 'gallery-count-badge';
+    countBadge.textContent = `1 / ${slides.length}`;
+    gallery.appendChild(countBadge);
     
     // Setup indicators
     indicatorsContainer.innerHTML = '';
@@ -448,6 +457,8 @@ Experiencia práctica en Python, Java, APIs REST, servicios Cloud en AWS, análi
           indicator.classList.remove('active');
         }
       });
+
+      countBadge.textContent = `${currentSlideIndex + 1} / ${slides.length}`;
     };
     
     prevBtn.addEventListener('click', (e) => {
@@ -572,6 +583,26 @@ Experiencia práctica en Python, Java, APIs REST, servicios Cloud en AWS, análi
       openLightbox(images, startIndex >= 0 ? startIndex : 0);
     });
   });
+
+  // Allow zooming Hero Profile Photo in Lightbox
+  const heroAvatarFrame = document.getElementById('hero-avatar-frame');
+  if (heroAvatarFrame) {
+    const heroAvatarImg = heroAvatarFrame.querySelector('img');
+    const openProfilePhoto = () => {
+      if (!heroAvatarImg) return;
+      openLightbox([{
+        src: heroAvatarImg.src,
+        alt: 'Damián Ezequiel Fernández — AI Solutions Developer & Backend Engineer'
+      }], 0);
+    };
+    heroAvatarFrame.addEventListener('click', openProfilePhoto);
+    heroAvatarFrame.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        openProfilePhoto();
+      }
+    });
+  }
 
   // Attach click and keyboard listeners to certificate previews and view buttons
   const certElements = Array.from(document.querySelectorAll('.cert-card'));
@@ -708,7 +739,6 @@ Experiencia práctica en Python, Java, APIs REST, servicios Cloud en AWS, análi
   );
 
   if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    revealTargets.forEach(el => el.classList.add('reveal-item'));
     const revealObserver = new IntersectionObserver((entries, observer) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
@@ -716,9 +746,18 @@ Experiencia práctica en Python, Java, APIs REST, servicios Cloud en AWS, análi
           observer.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+    }, { threshold: 0.01, rootMargin: '0px 0px 80px 0px' });
 
-    revealTargets.forEach(el => revealObserver.observe(el));
+    const viewportBottom = window.innerHeight + 80;
+    revealTargets.forEach(el => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < viewportBottom) {
+        el.classList.add('reveal-item', 'revealed');
+      } else {
+        el.classList.add('reveal-item');
+        revealObserver.observe(el);
+      }
+    });
   }
 
 });

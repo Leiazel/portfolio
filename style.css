@@ -572,7 +572,8 @@ body {
 .terminal-line {
   line-height: 1.6;
   white-space: pre-wrap;
-  word-break: break-all;
+  word-break: break-word;
+  overflow-wrap: anywhere;
 }
 
 .t-prompt { color: var(--primary); font-weight: bold; }
@@ -744,6 +745,28 @@ body {
   display: block;
 }
 
+.project-media.media-top {
+  object-position: top center;
+}
+
+.gallery-count-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 10;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #fff5f0;
+  background: rgba(26, 10, 0, 0.72);
+  border: 1px solid rgba(245, 237, 224, 0.25);
+  backdrop-filter: blur(4px);
+  padding: 2px 8px;
+  border-radius: 999px;
+  pointer-events: none;
+  letter-spacing: 0.4px;
+}
+
 video.project-media {
   background: #2c1a0e;
   outline: none;
@@ -892,6 +915,12 @@ video.project-media {
   color: #b45309;
   background: rgba(180, 83, 9, 0.12);
   border: 1px solid rgba(180, 83, 9, 0.35);
+}
+
+.project-status-badge.completed {
+  color: #15803d;
+  background: rgba(21, 128, 61, 0.1);
+  border: 1px solid rgba(21, 128, 61, 0.3);
 }
 
 .project-header-top {
@@ -1162,8 +1191,8 @@ video.project-media {
    ========================================================================== */
 .certificates-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 380px));
-  gap: 2.2rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+  gap: 2rem;
   margin-bottom: 2rem;
   justify-content: start;
 }
@@ -1207,12 +1236,13 @@ video.project-media {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 0.5rem;
+  flex-wrap: wrap;
+  gap: 0.45rem;
   padding: 0.65rem 1rem;
   background: rgba(44, 26, 14, 0.05);
   border-bottom: 1px solid rgba(185, 28, 28, 0.1);
   font-family: var(--font-mono);
-  font-size: 0.74rem;
+  font-size: 0.72rem;
 }
 
 .cert-tag {
@@ -1266,6 +1296,12 @@ video.project-media {
   background: rgba(185, 28, 28, 0.08);
   color: var(--primary);
   border: 1px solid rgba(185, 28, 28, 0.25);
+}
+
+.tag-data {
+  background: rgba(14, 116, 144, 0.1);
+  color: #0e7490;
+  border: 1px solid rgba(14, 116, 144, 0.28);
 }
 
 .cert-verified {
@@ -2379,9 +2415,10 @@ video.project-media {
 
 /* 2. Hero Key Metrics Strip */
 .hero-metrics {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.75rem;
+  max-width: 540px;
   margin-bottom: 2rem;
 }
 
@@ -2747,6 +2784,140 @@ video.project-media {
   .reveal-item {
     opacity: 1 !important;
     transform: none !important;
+  }
+}
+
+/* ==========================================================================
+   11. Hero Profile Avatar & Identity Header (GitHub Photo Integration)
+   ========================================================================== */
+.hero-identity-row {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.hero-avatar-frame {
+  position: relative;
+  flex-shrink: 0;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  padding: 3px;
+  background: linear-gradient(135deg, var(--primary), var(--gold), var(--secondary));
+  box-shadow: 0 8px 24px rgba(185, 28, 28, 0.22), 0 0 0 4px rgba(245, 237, 224, 0.9);
+  transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+  cursor: zoom-in;
+}
+
+.hero-avatar-frame:hover {
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: 0 12px 30px rgba(185, 28, 28, 0.32), 0 0 0 4px rgba(255, 248, 237, 1);
+}
+
+.hero-avatar-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 20%;
+  display: block;
+  border: 2px solid #fff8ed;
+}
+
+.hero-avatar-badge {
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #fff5f0;
+  border: 2px solid #f5ede0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.62rem;
+  box-shadow: 0 2px 6px rgba(44, 26, 14, 0.25);
+}
+
+.hero-identity-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.45rem;
+}
+
+.hero-identity-meta .status-badge {
+  margin-bottom: 0;
+}
+
+.hero-handle-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.hero-handle-pill:hover {
+  color: var(--primary);
+}
+
+.contact-profile-mini {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin-bottom: 1.25rem;
+  padding: 0.75rem 0.95rem;
+  background: rgba(255, 252, 245, 0.78);
+  border: 1px solid rgba(185, 28, 28, 0.16);
+  border-radius: 10px;
+}
+
+.contact-profile-mini img {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 20%;
+  border: 2px solid rgba(185, 28, 28, 0.45);
+  flex-shrink: 0;
+}
+
+.contact-profile-mini-info {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.3;
+}
+
+.contact-profile-mini-name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.98rem;
+  color: var(--ink);
+}
+
+.contact-profile-mini-role {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--primary);
+}
+
+@media (max-width: 560px) {
+  .hero-identity-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.85rem;
+  }
+
+  .hero-avatar-frame {
+    width: 84px;
+    height: 84px;
   }
 }
 
