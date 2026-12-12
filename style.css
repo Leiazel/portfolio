@@ -303,7 +303,7 @@ body {
    Hero Section
    ========================================================================== */
 .hero-section {
-  min-height: 100vh;
+  min-height: auto;
   display: flex;
   align-items: center;
   padding-top: 100px;
@@ -622,6 +622,10 @@ body {
 .section {
   padding: 90px 0;
   position: relative;
+}
+
+.experience-section {
+  padding-top: 50px;
 }
 
 .section-header {
@@ -1027,6 +1031,73 @@ video.project-media {
 .project-link-text:hover { color: var(--primary); }
 .project-link-text i { transition: var(--transition-fast); }
 .project-link-text:hover i:last-child { transform: translateX(3px); }
+
+/* ==========================================================================
+   Experience Section
+   ========================================================================== */
+.experience-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(330px, 0.85fr);
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.experience-gallery-wrapper {
+  height: 430px;
+  border-bottom: 0;
+  border-right: 1px solid rgba(185, 28, 28, 0.12);
+}
+
+.experience-content {
+  padding: 2.2rem;
+  justify-content: center;
+}
+
+.experience-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.9rem;
+}
+
+.experience-period {
+  color: var(--text-mute);
+  font-size: 0.76rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.experience-company {
+  font-family: var(--font-display);
+  font-size: 2.15rem;
+  color: var(--ink);
+  line-height: 1.1;
+  margin-bottom: 0.35rem;
+}
+
+.experience-role {
+  color: var(--secondary);
+  font-size: 0.92rem;
+  font-weight: 600;
+  margin-bottom: 1.2rem;
+}
+
+.experience-description {
+  color: var(--text-muted);
+  line-height: 1.75;
+  margin-bottom: 1.35rem;
+}
+
+.experience-tech-list {
+  margin-bottom: 1.35rem;
+}
+
+.experience-links {
+  margin-top: auto;
+}
 
 /* ==========================================================================
    Skills Section — Parchment Console Style
@@ -1971,6 +2042,10 @@ video.project-media {
     padding: 65px 0;
   }
 
+  .experience-section {
+    padding-top: 35px;
+  }
+
   .section-header {
     margin-bottom: 2.2rem;
     gap: 1rem;
@@ -2071,6 +2146,25 @@ video.project-media {
 
   .project-gallery-wrapper {
     height: 200px;
+  }
+
+  .experience-card {
+    grid-template-columns: 1fr;
+  }
+
+  .experience-gallery-wrapper {
+    min-height: 0;
+    height: 300px;
+    border-right: 0;
+    border-bottom: 1px solid rgba(185, 28, 28, 0.12);
+  }
+
+  .experience-content {
+    padding: 1.5rem;
+  }
+
+  .experience-company {
+    font-size: 1.75rem;
   }
 
   /* Skills Console */
@@ -2503,133 +2597,6 @@ video.project-media {
   background: rgba(44, 26, 14, 0.04);
 }
 
-/* 4. Project Management & Agile Methodology Bento Showcase */
-.pm-methodology-showcase {
-  margin-top: 2.2rem;
-  background: rgba(252, 244, 232, 0.92);
-  border: 1px solid rgba(185, 28, 28, 0.2);
-  border-radius: 10px;
-  padding: 1.75rem;
-  box-shadow: var(--shadow-medium);
-  position: relative;
-  overflow: hidden;
-}
-
-.pm-methodology-showcase::before {
-  content: '';
-  position: absolute;
-  top: 0; left: 0; right: 0;
-  height: 3px;
-  background: linear-gradient(90deg, var(--primary), var(--secondary), var(--gold));
-}
-
-.pm-showcase-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  flex-wrap: wrap;
-  gap: 0.8rem;
-  margin-bottom: 1.4rem;
-  padding-bottom: 0.9rem;
-  border-bottom: 1px solid rgba(185, 28, 28, 0.14);
-}
-
-.pm-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  font-size: 0.7rem;
-  font-weight: 700;
-  color: var(--primary);
-  background: rgba(185, 28, 28, 0.08);
-  border: 1px solid rgba(185, 28, 28, 0.22);
-  padding: 0.18rem 0.6rem;
-  border-radius: 4px;
-  margin-bottom: 0.4rem;
-  letter-spacing: 0.5px;
-}
-
-.pm-showcase-title {
-  font-family: var(--font-display);
-  font-size: 1.22rem;
-  font-weight: 700;
-  color: var(--ink);
-  line-height: 1.3;
-}
-
-.pm-showcase-sub {
-  font-size: 0.76rem;
-  color: var(--secondary);
-  font-weight: 600;
-  background: rgba(194, 65, 12, 0.08);
-  border: 1px solid rgba(194, 65, 12, 0.2);
-  padding: 0.25rem 0.7rem;
-  border-radius: 4px;
-}
-
-.pm-pillars-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1.1rem;
-}
-
-.pm-pillar-card {
-  background: rgba(255, 252, 245, 0.88);
-  border: 1px solid rgba(185, 28, 28, 0.14);
-  border-radius: 8px;
-  padding: 1.2rem;
-  transition: transform var(--transition-fast), border-color var(--transition-fast),
-              box-shadow var(--transition-fast);
-}
-
-.pm-pillar-card:hover {
-  transform: translateY(-3px);
-  border-color: rgba(185, 28, 28, 0.35);
-  box-shadow: 0 6px 18px rgba(185, 28, 28, 0.08);
-  background: rgba(255, 252, 245, 0.99);
-}
-
-.pm-pillar-top {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 0.65rem;
-}
-
-.pm-pillar-icon {
-  width: 36px;
-  height: 36px;
-  border-radius: 6px;
-  background: rgba(185, 28, 28, 0.08);
-  border: 1px solid rgba(185, 28, 28, 0.2);
-  color: var(--primary);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 1.1rem;
-}
-
-.pm-pillar-num {
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: var(--text-mute);
-  opacity: 0.75;
-}
-
-.pm-pillar-title {
-  font-family: var(--font-display);
-  font-size: 0.98rem;
-  font-weight: 700;
-  color: var(--ink);
-  margin-bottom: 0.4rem;
-}
-
-.pm-pillar-desc {
-  font-size: 0.84rem;
-  color: var(--text-muted);
-  line-height: 1.6;
-}
-
 /* 5. Certificate Category Filters */
 .cert-filters {
   display: flex;
@@ -2754,9 +2721,6 @@ video.project-media {
     visibility: visible;
   }
 
-  .pm-pillars-grid {
-    grid-template-columns: 1fr;
-  }
 }
 
 /* 9. Scroll Reveal Transitions */
